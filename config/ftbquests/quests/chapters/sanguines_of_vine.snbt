@@ -1490,8 +1490,10 @@
 						]
 					}
 				}
+				title: "Any weather idol"
 				type: "item"
 			}]
+			title: "Weather Idols"
 			x: -13.0d
 			y: -4.5d
 		}
