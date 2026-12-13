@@ -1,12 +1,12 @@
 //priority: 200
 // Reverse Eon Recipes
-//requires: reverseeon
+//requires: dimension_suitcase
 
 ServerEvents.recipes(event => {
 
     const remove = [
-        'reverseeon:dimension_portal',
-        'reverseeon:myth_mural'
+        'dimension_suitcase:dimension_portal',
+        'dimension_suitcase:suitcase_handbook'
     ]
 
     remove.forEach(item => {
@@ -14,16 +14,19 @@ ServerEvents.recipes(event => {
     })
 
     event.shaped(
-        Item.of('reverseeon:myth_mural'),
+        Item.of('desecratedcore:knowledge_fruit'),
         [
-            'AAA',
             'ABA',
-            'ACA'
+            'CDE',
+            'AFA'
         ],
         {
-            B: 'reverseeon:french_blue',
-            C: 'minecraft:elytra',
-            A: 'minecraft:painting'
+            A: 'butchery:themightymeatball',
+            E: 'desecratedcore:artificial_life',
+            B: 'desecratedcore:enlightened_chrysalis',
+            C: 'desecratedcore:primordial_life',
+            D: 'desecratedcore:macabre_heart',
+            F: 'desecratedcore:bloody_whisper'
         }
     )
 
@@ -35,11 +38,11 @@ ServerEvents.recipes(event => {
             'AFA'
         ],
         {
-            A: 'desecratedcore:overflowing_red',
+            A: 'butchery:themightymeatball',
             E: 'desecratedcore:artificial_life',
             B: 'desecratedcore:enlightened_chrysalis',
             C: 'desecratedcore:primordial_life',
-            D: 'desecratedcore:macabre_heart',
+            D: 'desecratedcore:overflowing_red',
             F: 'desecratedcore:bloody_whisper'
         }
     )
@@ -54,10 +57,26 @@ ServerEvents.recipes(event => {
         {
             A: 'desecratedcore:all_node',
             C: 'reliquary:witherless_rose',
-            B: 'reverseeon:french_blue',
+            B: 'bloodmagic:weakbloodorb',
             E: 'otherverse:cinnabar',
             F: 'modestmining:valkyrium_ingot',
             D: 'desecratedcore:mana_apple'
         }
-    )
+    ).keepIngredient('reliquary:witherless_rose').replaceIngredient('bloodmagic:weakbloodorb', 'biomancy:stone_powder')
+
+    event.shapeless(
+        Item.of('desecratedcore:mana_apple'),
+        [
+            '#desecrated:mana_condenser',
+            'desecratedcore:macabre_heart',
+            'minecraft:enchanted_golden_apple',
+            'otherverse:quicksilver',
+            'otherverse:quicksilver',
+            'otherverse:quicksilver',
+            'otherverse:quicksilver',
+            'otherverse:quicksilver',
+            'otherverse:quicksilver'
+        ]
+    ).keepIngredient('#desecrated:mana_condenser').keepIngredient('desecratedcore:macabre_heart')
+
 })

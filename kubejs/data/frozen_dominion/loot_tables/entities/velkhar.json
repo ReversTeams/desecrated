@@ -6,7 +6,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "reverseeon:dimension_portal"
+          "name": "dimension_suitcase:dimension_portal"
         }
       ]
     }

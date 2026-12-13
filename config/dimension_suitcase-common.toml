@@ -1,0 +1,173 @@
+
+#Where the suitcase drops you inside the island dimension.
+#Change these if you import your own map — the built-in island landing pad sits at 38 / 106 / 18.
+#The island dimension's world height is Y 0-255, so arriveY must stay inside that range.
+[arrival]
+	#Range: -3.0E7 ~ 3.0E7
+	arriveX = 0.5
+	#Used by the pre-made map mode. The generated island lands by its own heightmap.
+	#Range: -63.0 ~ 2000.0
+	arriveY = 106.0
+	#Just south of the centred welcome house, still on the flat disc.
+	#Range: -3.0E7 ~ 3.0E7
+	arriveZ = 14.5
+
+#Island behaviour.
+[island]
+	#How wide each island is, in blocks: walking past half of this from an island's centre turns you
+	#back. Every suitcase has its own island, 4096 blocks from the next, so this stays below 3,900.
+	#Range: 16.0 ~ 6.0E7
+	worldBorderSize = 1600.0
+	#Falling below this Y inside the island sends you home. Set far below 0 to effectively disable.
+	#Range: -2048.0 ~ 255.0
+	voidExitY = -64.0
+	#Operators may do everything on every island, whoever owns it. Turn off to hold them to the
+	#same permissions as everyone else.
+	opsBypassAccess = true
+	#Give an Exit Doorway to the first player who ever enters the island (once per world).
+	#Turn off if you'd rather everyone crafted their own.
+	grantExitDoorToFirstPlayer = true
+	#Let Nether portals be lit inside the island. Vanilla only allows this in the Overworld
+	#and the Nether, so without this a portal frame on the island simply refuses to light.
+	allowNetherPortals = false
+	#Send players who reached the Nether from the island back to the island, instead of the
+	#Overworld. Vanilla always pairs the Nether with the Overworld, which would strand them
+	#far from their suitcase. Turn off for strict vanilla behaviour.
+	netherReturnsToIsland = false
+
+#Carrying creatures and players into the island with the suitcase item.
+[carry]
+	#Left-click a harmless creature with the suitcase to bring it along.
+	allowCarryingCreatures = true
+	#Let the suitcase pick up hostile creatures as well. Off by default, because the island
+	#is meant to be a refuge — turn it on if you would rather decide for yourself what
+	#belongs in there. Needs allowCarryingCreatures on as well. Inserting an Undead Control
+	#Card in the island's terminal unlocks this for that island regardless of this setting.
+	allowCarryingHostiles = false
+	#Creatures that may always be carried, even while allowCarryingHostiles is off.
+	#Some mods file friendly or neutral creatures under the hostile category, which leaves
+	#them stuck outside for no good reason; list them here to let just those through.
+	#One entity id per entry, and "modid:*" covers everything a single mod adds:
+	#  carryAlwaysAllowed = ["alexsmobs:bunfungus", "iceandfire:*"]
+	#This only waives the hostile check — allowCarryingCreatures still has the final say.
+	carryAlwaysAllowed = []
+	#Right-click another player to send them a carry invite.
+	allowCarryingPlayers = true
+	#Ticks a player must wait between sending carry invites (20 ticks = 1 second).
+	#Range: 0 ~ 12000
+	inviteCooldownTicks = 100
+	#How long a carry invite stays valid before it lapses, in ticks.
+	#Range: 100 ~ 24000
+	inviteExpiryTicks = 600
+
+#Suitcase Tablet — the handheld terminal for the island's storage network.
+[tablet]
+	#How many storage boxes a fresh Computer Suitcase can hold in its network.
+	#Range: 1 ~ 100000
+	defaultBoxCap = 50
+	#Upper limit the box cap can be raised to with Master Cards.
+	#Range: 1 ~ 100000
+	maxBoxCap = 1000
+	#How much one Master Card raises the box cap on an unlocked computer.
+	#Range: 1 ~ 100000
+	capPerCard = 50
+
+#The island can be BUILT BY CODE instead of a pre-made map: a big ocean island with
+#stone, dirt, grass, beaches and vanilla-style ore veins under it (deepslate below Y 0).
+#Turn this off to go back to the bundled (or custom_world) .mca map.
+#When on, the .mca copy at startup and the reset-card refill are skipped.
+[generated_island]
+	#Generate the island in code instead of installing a pre-made map.
+	useGeneratedIsland = false
+
+#Use your OWN map for the island instead of the one bundled with the mod.
+#
+#How to do it:
+#  1. Build your island in a world whose height matches this dimension (Y 0-255).
+#  2. Copy that world's 'region' folder (and 'poi' / 'entities' if you have them) into
+#     one folder of your own, e.g.  C:/my_island/region/*.mca
+#  3. Point customIslandFolder at that parent folder (here: C:/my_island).
+#
+#Files are only installed into a save when the island is still empty, so an existing island
+#is never overwritten by accident. Use reimportOnStart while you're still editing the map,
+#and remember to set the arrival coordinates in [arrival] to a spot on YOUR map.
+[custom_world]
+	#Folder holding your own region/ (and optionally poi/ and entities/) chunk files.
+	#Leave empty to use the map bundled with the mod. Absolute paths are safest.
+	customIslandFolder = "config/reverseeon_world"
+	#Re-copy the map into the save every time the server starts, replacing what's there.
+	#Handy while building a map; leave off for normal play or your island resets each launch.
+	reimportOnStart = false
+
+#The suitcase and the tablet.
+[suitcase]
+	#Sneak + right-click on a SHUT suitcase picks it up (where you may build).
+	pickupWhenShut = true
+	#Seconds an opened suitcase stays open before it shuts itself, with a warning first. 0 never shuts.
+	#Each island's owner can change it for their own suitcase in its Computer Suitcase (autoclose).
+	#Range: 0 ~ 3600
+	autoCloseSeconds = 30
+	#Let an island's owner have a new suitcase made when the old one cannot be found anywhere (call it twice within 10 seconds). The old one crumbles wherever it turns up.
+	reissueLostSuitcase = false
+	#The most items one crafting request (/craft in the Suitcase Tablet) may ask for.
+	#Range: 1 ~ 4096
+	craftRequestMax = 1024
+
+#Suitcase camps: a suitcase left in the Overworld, waiting for whoever picks it up first.
+[camps]
+	#Scatter suitcase camps across the Overworld, about one every 20,000 blocks.
+	generateCamps = false
+	#Put one camp near the world's spawn when a new world is created.
+	starterCamp = false
+
+#The Suitcase Handbook, the mod's guide.
+[handbook]
+	#Give every player a Suitcase Handbook the first time they join.
+	giveOnFirstJoin = false
+
+#Backups of the islands, in <world>/dimension_suitcase_backups. A restore (/suitcase island restore) is put back at the next start.
+[backups]
+	#Back up the whole island dimension as the server starts, whenever this mod's version is not the last start's.
+	backupOnUpdate = true
+	#Back up an island's files before it is reset.
+	backupBeforeReset = true
+	#How many backups of each kind (whole, and single islands) to keep; older ones are deleted.
+	#Range: 1 ~ 50
+	backupsKept = 3
+
+#The house: the Computer Suitcase's moods and what it notices.
+[house]
+	#Welcome an island's people home after ten minutes away, with a few seconds of regeneration while it is happy enough.
+	welcomeHome = true
+	#Announce visitors, call out monsters at its door, and warn when its power runs low.
+	alerts = true
+
+#The Computer Suitcase's software installs (1.0.4).
+[software]
+	#How long a version takes to install, in seconds (0: at once).
+	#Range: 0 ~ 3600
+	installSeconds = 60
+	#In creative, an install is done at once.
+	creativeInstantInstall = true
+
+#The island's edge, the wall at an island's reach (1.0.4).
+[edge]
+	#The edge is a wall that stops players, shown as they come near. Off: the edge is not kept at all.
+	wall = true
+	#Whoever gets past the edge anyway (a pearl, a glitch) is pulled back to the island's spawn. Off: set back just inside.
+	pullBack = true
+	#Being pulled back angers the house, which says so.
+	angersHouse = true
+	#(Client) How far from the edge, in blocks, the wall begins to show, faint at first and plain up close. 0: as far as the view distance, as the world border does.
+	#Range: 0.0 ~ 512.0
+	showDistance = 0.0
+
+#(Client) Screen effects: for players who want a steadier screen.
+[effects]
+	#The glitch over the screen when pulled back past the island's edge (flashes and tears).
+	glitch = true
+	#The Storm's slight camera roll and the view breathing in and out.
+	stormCamera = true
+	#The Storm's visuals: auto (by the graphics setting), low, medium, high or ultra.
+	stormQuality = "auto"
+

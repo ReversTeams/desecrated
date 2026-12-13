@@ -65,16 +65,16 @@
     "result": "deny"
   },
   {
-    "dimension": "reverseeon:island_dim",
+    "dimension": "dimension_suitcase:island_dim",
     "result": "deny"
   },
   {
-    "dimension": "reverseeon:island_dim",
+    "dimension": "dimension_suitcase:island_dim",
     "mod": "vampirism",
     "result": "deny"
   },
   {
-    "dimension": "reverseeon:island_dim",
+    "dimension": "dimension_suitcase:island_dim",
     "mod": "thedulling",
     "result": "deny"
   },

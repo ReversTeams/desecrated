@@ -81,7 +81,6 @@ ServerEvents.recipes(event => {
         'reliquary:angelheart_vial',
         'reliquary:angelic_feather',
         'reliquary:phoenix_down',
-        'reliquary:alkahestry_tome',
         'reliquary:serpent_staff',
         'reliquary:rending_gale',
         'reliquary:glacial_staff',
@@ -113,6 +112,14 @@ ServerEvents.recipes(event => {
 
     remove.forEach(item => {
         event.remove({ output: item })
+    })
+
+    const removeCraftingShaped = [
+        'reliquary:alkahestry_tome'
+    ]
+
+    removeCraftingShaped.forEach(item => {
+        event.remove({ output: item, type: 'minecraft:crafting_shaped' })
     })
 
     event.replaceInput(
@@ -257,7 +264,7 @@ ServerEvents.recipes(event => {
         ],
         {
             C: 'minecraft:leather_chestplate',
-            A: 'concatenatedadditionstools:experience_orb',
+            A: '#concatenation:experience_item',
             B: 'minecraft:amethyst_shard',
             D: '#desecrated:fate_item',
             E: 'minecraft:chainmail_chestplate'

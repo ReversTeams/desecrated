@@ -29,10 +29,10 @@
 		{
 			alpha: 150
 			dependency: "7E76C7368365FAD4"
-			height: 3.0d
-			image: "reverseeon:textures/gui/fate_wheel_gui.png"
+			height: 1.7d
+			image: "bloodyhell:textures/gui/spell_wheel_ornament.png"
 			rotation: 0.0d
-			width: 3.0d
+			width: 1.7d
 			x: -2.0d
 			y: -8.5d
 		}
@@ -72,16 +72,24 @@
 			entity_vis_size: 1.0f
 			hide_until_deps_complete: true
 			id: "7E76C7368365FAD4"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "0A2EA7F75FD2E9D8"
-				table_id: 6454273999420670365L
-				type: "random"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0A2EA7F75FD2E9D8"
+					table_id: 6454273999420670365L
+					type: "random"
+				}
+				{
+					id: "15AF4B6EB1EE5936"
+					item: "dimension_suitcase:suitcase_handbook"
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "5247AA6ACF39DBB0"
-				item: "reverseeon:dimension_portal"
+				item: "dimension_suitcase:dimension_portal"
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -2.0d
 			y: -5.5d
@@ -312,7 +320,6 @@
 				"48A6D492CA90CCBC"
 				"2CAC27219756C347"
 				"6D5A558BAF2999AF"
-				"75F95CECD4AA16BF"
 			]
 			entity_vis_size: 1.0f
 			id: "5043493D9D378B57"
@@ -359,8 +366,8 @@
 			}]
 			subtitle: "Correcting the Timeline"
 			tasks: [{
-				dimension: "reverseeon:island_dim"
-				icon: "reverseeon:soul_hourglass"
+				dimension: "dimension_suitcase:island_dim"
+				icon: "dimension_suitcase:suitcase_compass"
 				id: "2F64A509A4973EC2"
 				title: "Visit The Island"
 				type: "dimension"
@@ -371,190 +378,6 @@
 		}
 		{
 			dependencies: ["30B8AF0CD59F096C"]
-			dependency_requirement: "one_completed"
-			description: [
-				"&aVertin also sells a mural"
-				""
-				"&aYou can't move normally in the Depths of Myth, you need to bring teleportation or movement related items."
-			]
-			entity_vis_size: 1.0f
-			id: "724B5313422D79D1"
-			tasks: [
-				{
-					id: "13CA3F45BB1C0BC3"
-					item: "reverseeon:myth_mural"
-					type: "item"
-				}
-				{
-					id: "13810318F36EDDDA"
-					item: "reverseeon:rising_raindrop"
-					optional_task: true
-					type: "item"
-				}
-			]
-			x: -2.0d
-			y: -15.0d
-		}
-		{
-			dependencies: [
-				"7E76C7368365FAD4"
-				"640C90A0767F97C4"
-			]
-			entity_vis_size: 1.0f
-			id: "51829B2DC3089EA9"
-			tasks: [{
-				id: "6026CE39EF49B3C1"
-				item: "reverseeon:tome_of_the_eon"
-				type: "item"
-			}]
-			x: 0.0d
-			y: -7.5d
-		}
-		{
-			dependencies: ["7E76C7368365FAD4"]
-			entity_vis_size: 1.0f
-			id: "7A98E10EBF3578FD"
-			tasks: [{
-				id: "15B9EC1773EC31E6"
-				item: "reverseeon:suitcase_master_card"
-				type: "item"
-			}]
-			x: -3.5d
-			y: -6.5d
-		}
-		{
-			dependencies: ["640C90A0767F97C4"]
-			entity_vis_size: 1.0f
-			id: "039432F7BECCA56E"
-			tasks: [{
-				id: "61C5158394E8E3B5"
-				item: "reverseeon:quest_board"
-				type: "item"
-			}]
-			x: -3.5d
-			y: -9.5d
-		}
-		{
-			dependencies: ["51829B2DC3089EA9"]
-			entity_vis_size: 1.0f
-			id: "49355C9AA7AA47E9"
-			tasks: [{
-				id: "4FF854EC56AF182C"
-				item: {
-					Count: 1
-					id: "reverseeon:guiding_staff"
-					tag: {
-						Damage: 0
-					}
-				}
-				type: "item"
-			}]
-			x: 2.0d
-			y: -7.0d
-		}
-		{
-			dependencies: ["51829B2DC3089EA9"]
-			entity_vis_size: 1.0f
-			id: "57768FDA480C7A9A"
-			tasks: [{
-				id: "6EAEC7040DA4FE91"
-				item: {
-					Count: 1
-					id: "reverseeon:glasfeder"
-					tag: {
-						Damage: 0
-					}
-				}
-				type: "item"
-			}]
-			x: 2.0d
-			y: -8.5d
-		}
-		{
-			dependencies: ["51829B2DC3089EA9"]
-			entity_vis_size: 1.0f
-			id: "3B1A22E5800F6C97"
-			tasks: [{
-				id: "05D60A3089479DDF"
-				item: {
-					Count: 1
-					id: "reverseeon:equilibrium_umbrella"
-					tag: {
-						Damage: 0
-					}
-				}
-				type: "item"
-			}]
-			x: 1.5d
-			y: -9.5d
-		}
-		{
-			dependencies: ["51829B2DC3089EA9"]
-			entity_vis_size: 1.0f
-			id: "19C2CB9FCC9AA756"
-			tasks: [{
-				id: "12FA5C86A6EAA62E"
-				item: "reverseeon:broom_jet"
-				type: "item"
-			}]
-			x: 1.5d
-			y: -6.0d
-		}
-		{
-			dependencies: ["51829B2DC3089EA9"]
-			entity_vis_size: 1.0f
-			id: "12F269F1A992C498"
-			tasks: [
-				{
-					id: "2360168336DC4732"
-					item: {
-						Count: 1
-						id: "reverseeon:arcanist_helmet"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
-				}
-				{
-					id: "796F5BDB3519B0C4"
-					item: {
-						Count: 1
-						id: "reverseeon:arcanist_chestplate"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
-				}
-				{
-					id: "53CCBE4D552DFBBB"
-					item: {
-						Count: 1
-						id: "reverseeon:arcanist_leggings"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
-				}
-				{
-					id: "057BC1EFCDF15AE7"
-					item: {
-						Count: 1
-						id: "reverseeon:arcanist_boots"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
-				}
-			]
-			x: 0.0d
-			y: -9.0d
-		}
-		{
-			dependencies: ["724B5313422D79D1"]
 			entity_vis_size: 1.0f
 			id: "2CAC27219756C347"
 			tasks: [{
@@ -562,11 +385,11 @@
 				item: "desecratedcore:bloody_whisper"
 				type: "item"
 			}]
-			x: 1.5d
+			x: 1.0d
 			y: -16.5d
 		}
 		{
-			dependencies: ["724B5313422D79D1"]
+			dependencies: ["30B8AF0CD59F096C"]
 			entity_vis_size: 1.0f
 			id: "48A6D492CA90CCBC"
 			tasks: [{
@@ -574,11 +397,11 @@
 				item: "desecratedcore:primordial_life"
 				type: "item"
 			}]
-			x: 0.0d
+			x: -0.5d
 			y: -16.5d
 		}
 		{
-			dependencies: ["724B5313422D79D1"]
+			dependencies: ["30B8AF0CD59F096C"]
 			entity_vis_size: 1.0f
 			id: "0E60C4338B314A9A"
 			tasks: [{
@@ -590,37 +413,48 @@
 			y: -16.5d
 		}
 		{
-			dependencies: ["724B5313422D79D1"]
+			dependencies: ["30B8AF0CD59F096C"]
 			entity_vis_size: 1.0f
 			id: "348B1A9D1D16946B"
 			tasks: [{
-				id: "1E972F8A9A64F2ED"
-				item: "desecratedcore:macabre_heart"
+				id: "40BC3FEA90F39823"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "desecratedcore:macabre_heart"
+							}
+							{
+								Count: 1b
+								id: "desecratedcore:overflowing_red"
+							}
+						]
+					}
+				}
+				title: "Macabre Heart or Overflowing red"
 				type: "item"
 			}]
-			x: -6.5d
+			title: "The Heart"
+			x: -2.0d
 			y: -16.5d
 		}
 		{
-			dependencies: ["6C5E0B16261EB864"]
+			dependencies: ["12D3DC3463838A21"]
 			entity_vis_size: 1.0f
 			id: "30B8AF0CD59F096C"
 			tasks: [{
 				id: "7C9F8578DF97F343"
-				item: {
-					Count: 1
-					id: "minecraft:elytra"
-					tag: {
-						Damage: 0
-					}
-				}
+				item: "butchery:themightymeatball"
 				type: "item"
 			}]
 			x: -2.0d
-			y: -13.5d
+			y: -15.0d
 		}
 		{
-			dependencies: ["724B5313422D79D1"]
+			dependencies: ["30B8AF0CD59F096C"]
 			entity_vis_size: 1.0f
 			id: "6D5A558BAF2999AF"
 			tasks: [{
@@ -684,49 +518,6 @@
 			title: "Velkhar"
 			x: -2.0d
 			y: -3.0d
-		}
-		{
-			dependencies: [
-				"724B5313422D79D1"
-				"5E4843A125E63E64"
-			]
-			entity_vis_size: 1.0f
-			id: "75F95CECD4AA16BF"
-			tasks: [{
-				id: "48AD9E2163A85A39"
-				item: "desecratedcore:overflowing_red"
-				type: "item"
-			}]
-			x: -2.0d
-			y: -18.0d
-		}
-		{
-			dependencies: ["724B5313422D79D1"]
-			entity_vis_size: 2.0f
-			id: "5E4843A125E63E64"
-			size: 1.2d
-			tasks: [{
-				entity: "reverseeon:guiding_ones_creation"
-				entity_use_tag: false
-				entity_vis_cycle_seconds: 0.0f
-				entity_vis_enabled: false
-				entity_vis_idle_mode: "USE_GLOBAL"
-				entity_vis_offset_x: 0.0f
-				entity_vis_offset_y: 0.0f
-				entity_vis_rotation: 0.0f
-				entity_vis_silhouette_mode: "NONE"
-				entity_vis_size: 1.0f
-				entity_vis_slim_arms: false
-				entity_vis_spin_mode: "USE_GLOBAL"
-				entity_vis_tag_cycle_mode: "USE_GLOBAL"
-				entity_vis_use_as_quest_icon: false
-				entity_vis_walk_mode: "USE_GLOBAL"
-				id: "49F37CF6DC7C5B31"
-				type: "kill"
-				value: 1L
-			}]
-			x: -2.0d
-			y: -16.5d
 		}
 		{
 			dependencies: ["171FDA40D98FA659"]
@@ -809,6 +600,73 @@
 			title: "Warmth"
 			x: 0.0d
 			y: -3.0d
+		}
+		{
+			dependencies: ["7E76C7368365FAD4"]
+			entity_vis_size: 1.0f
+			id: "55393C08F4BE375D"
+			tasks: [{
+				id: "3476E93252E1015C"
+				item: "dimension_suitcase:suitcase_exit_door"
+				type: "item"
+			}]
+			x: -3.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["7E76C7368365FAD4"]
+			entity_vis_size: 1.0f
+			id: "51920AA139DBF02F"
+			tasks: [{
+				id: "047249A3058DE3A6"
+				item: "dimension_suitcase:suitcase_spawn_plate"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["640C90A0767F97C4"]
+			entity_vis_size: 1.0f
+			id: "62A40515A5F9449A"
+			tasks: [
+				{
+					id: "2B21E5A10C874FD5"
+					item: "dimension_suitcase:computer_suitcase"
+					type: "item"
+				}
+				{
+					id: "0070F3C494B2A4D0"
+					item: "dimension_suitcase:suitcase_master_card"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["62A40515A5F9449A"]
+			entity_vis_size: 1.0f
+			id: "313A36679DCC7D8C"
+			tasks: [{
+				id: "01357E26364AA55C"
+				item: "dimension_suitcase:suitcase_tablet"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["6C5E0B16261EB864"]
+			entity_vis_size: 1.0f
+			id: "12D3DC3463838A21"
+			tasks: [{
+				id: "512DF029969D9173"
+				item: "butchery:raw_dragon_meat"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -13.5d
 		}
 	]
 	title: "The Fruit"

@@ -1,0 +1,1650 @@
+{
+  "version": 17,
+  "enabled": true,
+  "renderSelfInFirstPerson": false,
+  "renderOtherPlayers": true,
+  "showHiddenOffhand": true,
+  "shieldOnBack": true,
+  "activeProfile": "default",
+  "blacklist": [],
+  "groups": [
+    {
+      "id": "weapon",
+      "name": "",
+      "icon": "",
+      "source": "BUILTIN",
+      "enabled": true,
+      "kind": "WEAPON",
+      "match": "",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 1,
+        "entries": {
+          "1": {
+            "visible": true,
+            "alignment": "TORSO",
+            "pivotX": 0,
+            "pivotY": 0,
+            "pivotEnd": 0,
+            "pivotOffsetX": 0.0,
+            "pivotOffsetY": 0.0,
+            "pivotOffsetZ": 0.0,
+            "pivotShiftX": 0.0,
+            "pivotShiftY": 0.0,
+            "pivotShiftZ": 0.0,
+            "posX": 7.0,
+            "posY": 11.0,
+            "posZ": 1.75,
+            "rotX": -5.5,
+            "rotY": 3.75,
+            "rotZ": 135.25,
+            "scale": 100.0,
+            "thickness": 100.0,
+            "mergesInto": ""
+          },
+          "2": {
+            "visible": true,
+            "alignment": "TORSO",
+            "pivotX": 0,
+            "pivotY": 0,
+            "pivotEnd": 0,
+            "pivotOffsetX": 0.0,
+            "pivotOffsetY": 0.0,
+            "pivotOffsetZ": 0.0,
+            "pivotShiftX": 0.0,
+            "pivotShiftY": 0.0,
+            "pivotShiftZ": 0.0,
+            "posX": -7.0,
+            "posY": 11.0,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 0.0,
+            "rotZ": -135.0,
+            "scale": 100.0,
+            "thickness": 100.0,
+            "mergesInto": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "tool",
+      "name": "",
+      "icon": "",
+      "source": "BUILTIN",
+      "enabled": true,
+      "kind": "TOOL",
+      "match": "",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 2,
+        "entries": {
+          "1": {
+            "visible": true,
+            "alignment": "HIP_RIGHT",
+            "pivotX": 0,
+            "pivotY": 0,
+            "pivotEnd": 0,
+            "pivotOffsetX": 0.0,
+            "pivotOffsetY": 0.0,
+            "pivotOffsetZ": 0.0,
+            "pivotShiftX": 0.0,
+            "pivotShiftY": 0.0,
+            "pivotShiftZ": 0.0,
+            "posX": -4.0,
+            "posY": -5.0,
+            "posZ": -7.0,
+            "rotX": 145.0,
+            "rotY": 90.0,
+            "rotZ": 0.0,
+            "scale": 100.0,
+            "thickness": 100.0,
+            "mergesInto": ""
+          },
+          "2": {
+            "visible": true,
+            "alignment": "HIP_LEFT",
+            "pivotX": 0,
+            "pivotY": 0,
+            "pivotEnd": 0,
+            "pivotOffsetX": 0.0,
+            "pivotOffsetY": 0.0,
+            "pivotOffsetZ": 0.0,
+            "pivotShiftX": 0.0,
+            "pivotShiftY": 0.0,
+            "pivotShiftZ": 0.0,
+            "posX": 4.0,
+            "posY": -5.0,
+            "posZ": -10.0,
+            "rotX": 145.0,
+            "rotY": -90.0,
+            "rotZ": 0.0,
+            "scale": 100.0,
+            "thickness": 100.0,
+            "mergesInto": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "shield",
+      "name": "",
+      "icon": "",
+      "source": "BUILTIN",
+      "enabled": true,
+      "kind": "SHIELD",
+      "match": "",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 1,
+        "entries": {
+          "1": {
+            "visible": true,
+            "alignment": "TORSO",
+            "pivotX": 0,
+            "pivotY": 0,
+            "pivotEnd": 0,
+            "pivotOffsetX": 0.0,
+            "pivotOffsetY": 0.0,
+            "pivotOffsetZ": 0.0,
+            "pivotShiftX": 0.0,
+            "pivotShiftY": 0.0,
+            "pivotShiftZ": 0.0,
+            "posX": 0.0,
+            "posY": 0.0,
+            "posZ": -2.0,
+            "rotX": -4.0,
+            "rotY": 0.0,
+            "rotZ": 36.5,
+            "scale": 100.0,
+            "thickness": 100.0,
+            "mergesInto": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "ranged",
+      "name": "",
+      "icon": "",
+      "source": "BUILTIN",
+      "enabled": false,
+      "kind": "RANGED",
+      "match": "",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 1,
+        "entries": {
+          "1": {
+            "visible": true,
+            "alignment": "TORSO",
+            "pivotX": 0,
+            "pivotY": 0,
+            "pivotEnd": 0,
+            "pivotOffsetX": 0.0,
+            "pivotOffsetY": 0.0,
+            "pivotOffsetZ": 0.0,
+            "pivotShiftX": 0.0,
+            "pivotShiftY": 0.0,
+            "pivotShiftZ": 0.0,
+            "posX": 0.0,
+            "posY": 0.0,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 0.0,
+            "rotZ": 0.0,
+            "scale": 100.0,
+            "thickness": 100.0,
+            "mergesInto": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "optional_items",
+      "name": "",
+      "icon": "minecraft:apple",
+      "source": "BUILTIN",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "hns_one_handed",
+      "name": "",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "hns:one_handed",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "hns_two_handed",
+      "name": "",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "hns:two_handed",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 1,
+        "entries": {
+          "1": {
+            "visible": true,
+            "alignment": "TORSO",
+            "pivotX": 0,
+            "pivotY": 0,
+            "pivotEnd": 0,
+            "pivotOffsetX": 0.0,
+            "pivotOffsetY": 0.0,
+            "pivotOffsetZ": 0.0,
+            "pivotShiftX": 0.0,
+            "pivotShiftY": 0.0,
+            "pivotShiftZ": 0.0,
+            "posX": 0.0,
+            "posY": 0.0,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 0.0,
+            "rotZ": 0.0,
+            "scale": 100.0,
+            "thickness": 100.0,
+            "mergesInto": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "hns_multi_handed",
+      "name": "",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "hns:multi_handed",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "scguns_pistol",
+      "name": "Scorched Guns · pistol",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": true,
+      "kind": "NONE",
+      "match": "scguns:pistol",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 1,
+        "entries": {
+          "1": {
+            "visible": true,
+            "alignment": "TORSO",
+            "pivotX": 0,
+            "pivotY": 0,
+            "pivotEnd": 0,
+            "pivotOffsetX": 0.0,
+            "pivotOffsetY": 0.0,
+            "pivotOffsetZ": 0.0,
+            "pivotShiftX": 0.0,
+            "pivotShiftY": 0.0,
+            "pivotShiftZ": 0.0,
+            "posX": 0.0,
+            "posY": -8.25,
+            "posZ": 2.0,
+            "rotX": 2.0,
+            "rotY": -0.75,
+            "rotZ": 68.25,
+            "scale": 100.0,
+            "thickness": 100.0,
+            "mergesInto": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "scguns_magnum",
+      "name": "Scorched Guns · magnum",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "scguns:magnum",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "scguns_smg",
+      "name": "Scorched Guns · smg",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "scguns:smg",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "scguns_rifle",
+      "name": "Scorched Guns · rifle",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "scguns:rifle",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "scguns_lmg",
+      "name": "Scorched Guns · lmg",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "scguns:lmg",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "scguns_shotgun",
+      "name": "Scorched Guns · shotgun",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "scguns:shotgun",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "scguns_sniper",
+      "name": "Scorched Guns · sniper",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "scguns:sniper",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "scguns_heavy",
+      "name": "Scorched Guns · heavy",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "scguns:heavy",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "scguns_flamethrower",
+      "name": "Scorched Guns · flamethrower",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "scguns:flamethrower",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "scguns_shock",
+      "name": "Scorched Guns · shock",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "scguns:shock",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "scguns_plasma",
+      "name": "Scorched Guns · plasma",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "scguns:plasma",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "scguns_laser",
+      "name": "Scorched Guns · laser",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "scguns:laser",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "scguns_special",
+      "name": "Scorched Guns · special",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "scguns:special",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "scguns_other",
+      "name": "Scorched Guns · other",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "scguns:other",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "tacz_guns",
+      "name": "Guns (all)",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": true,
+      "kind": "NONE",
+      "match": "tacz:*",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 1,
+        "entries": {
+          "1": {
+            "visible": true,
+            "alignment": "TORSO",
+            "pivotX": 0,
+            "pivotY": 0,
+            "pivotEnd": 0,
+            "pivotOffsetX": 1.75,
+            "pivotOffsetY": 0.0,
+            "pivotOffsetZ": 0.0,
+            "pivotShiftX": 0.0,
+            "pivotShiftY": 0.0,
+            "pivotShiftZ": 0.0,
+            "posX": 2.5,
+            "posY": -6.0,
+            "posZ": -0.25,
+            "rotX": 176.75,
+            "rotY": 4.75,
+            "rotZ": 64.5,
+            "scale": 100.0,
+            "thickness": 100.0,
+            "mergesInto": ""
+          },
+          "2": {
+            "visible": true,
+            "alignment": "TORSO",
+            "pivotX": 0,
+            "pivotY": 0,
+            "pivotEnd": 0,
+            "pivotOffsetX": 0.0,
+            "pivotOffsetY": 0.0,
+            "pivotOffsetZ": 0.0,
+            "pivotShiftX": 0.0,
+            "pivotShiftY": 0.0,
+            "pivotShiftZ": 0.0,
+            "posX": 0.0,
+            "posY": 6.25,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 0.0,
+            "rotZ": 39.5,
+            "scale": 100.0,
+            "thickness": 100.0,
+            "mergesInto": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "vanilla_bow",
+      "name": "",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "vanilla:bow",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "vanilla_sword",
+      "name": "",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "vanilla:sword",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "vanilla_shovel",
+      "name": "",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "vanilla:shovel",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "vanilla_pickaxe",
+      "name": "",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "vanilla:pickaxe",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "vanilla_axe",
+      "name": "",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "vanilla:axe",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "vanilla_hoe",
+      "name": "",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "vanilla:hoe",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "vanilla_mace",
+      "name": "",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "vanilla:mace",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "vanilla_shield",
+      "name": "",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "vanilla:shield",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "vanilla_trident",
+      "name": "",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "vanilla:trident",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "vanilla_crossbow",
+      "name": "",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "vanilla:crossbow",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "kind_bow",
+      "name": "",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": true,
+      "kind": "NONE",
+      "match": "kind:bow",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 1,
+        "entries": {
+          "1": {
+            "visible": true,
+            "alignment": "TORSO",
+            "pivotX": 0,
+            "pivotY": 0,
+            "pivotEnd": 0,
+            "pivotOffsetX": 0.0,
+            "pivotOffsetY": 0.0,
+            "pivotOffsetZ": 0.0,
+            "pivotShiftX": 0.0,
+            "pivotShiftY": 0.0,
+            "pivotShiftZ": 0.0,
+            "posX": -0.5,
+            "posY": 5.25,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 0.0,
+            "rotZ": 60.0,
+            "scale": 100.0,
+            "thickness": 100.0,
+            "mergesInto": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "kind_sword",
+      "name": "",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "kind:sword",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "kind_shovel",
+      "name": "",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "kind:shovel",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "kind_pickaxe",
+      "name": "",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "kind:pickaxe",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "kind_axe",
+      "name": "",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": true,
+      "kind": "NONE",
+      "match": "kind:axe",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 1,
+        "entries": {
+          "1": {
+            "visible": true,
+            "alignment": "TORSO",
+            "pivotX": 0,
+            "pivotY": 0,
+            "pivotEnd": 0,
+            "pivotOffsetX": 0.0,
+            "pivotOffsetY": 0.0,
+            "pivotOffsetZ": 0.0,
+            "pivotShiftX": 0.0,
+            "pivotShiftY": 0.0,
+            "pivotShiftZ": 0.0,
+            "posX": 5.0,
+            "posY": -18.0,
+            "posZ": -1.0,
+            "rotX": 0.0,
+            "rotY": 0.0,
+            "rotZ": 121.0,
+            "scale": 100.0,
+            "thickness": 100.0,
+            "mergesInto": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "kind_hoe",
+      "name": "",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "kind:hoe",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "kind_mace",
+      "name": "",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "kind:mace",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "kind_shield",
+      "name": "",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "kind:shield",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "kind_trident",
+      "name": "",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "kind:trident",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "kind_crossbow",
+      "name": "",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": true,
+      "kind": "NONE",
+      "match": "kind:crossbow",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 1,
+        "entries": {
+          "1": {
+            "visible": true,
+            "alignment": "TORSO",
+            "pivotX": 0,
+            "pivotY": 0,
+            "pivotEnd": 0,
+            "pivotOffsetX": 0.0,
+            "pivotOffsetY": 0.0,
+            "pivotOffsetZ": 0.0,
+            "pivotShiftX": 0.0,
+            "pivotShiftY": 0.0,
+            "pivotShiftZ": 0.0,
+            "posX": -6.75,
+            "posY": -15.0,
+            "posZ": -0.25,
+            "rotX": 0.0,
+            "rotY": 0.0,
+            "rotZ": 17.75,
+            "scale": 100.0,
+            "thickness": 100.0,
+            "mergesInto": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "tacz_smg",
+      "name": "Smg",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": true,
+      "kind": "NONE",
+      "match": "tacz:smg",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "tacz_sniper",
+      "name": "Sniper",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "tacz:sniper",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "tacz_rifle",
+      "name": "Rifle",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "tacz:rifle",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "tacz_mg",
+      "name": "Mg",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "tacz:mg",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "tacz_pistol",
+      "name": "Pistol",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": true,
+      "kind": "NONE",
+      "match": "tacz:pistol",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 2,
+        "entries": {
+          "1": {
+            "visible": true,
+            "alignment": "LEG_RIGHT",
+            "pivotX": 0,
+            "pivotY": 0,
+            "pivotEnd": 0,
+            "pivotOffsetX": 0.0,
+            "pivotOffsetY": 0.0,
+            "pivotOffsetZ": 0.0,
+            "pivotShiftX": 0.0,
+            "pivotShiftY": 0.0,
+            "pivotShiftZ": 0.0,
+            "posX": 0.0,
+            "posY": 25.0,
+            "posZ": 1.0,
+            "rotX": 35.0,
+            "rotY": 90.0,
+            "rotZ": -180.0,
+            "scale": 100.0,
+            "thickness": 100.0,
+            "mergesInto": ""
+          },
+          "2": {
+            "visible": true,
+            "alignment": "LEG_LEFT",
+            "pivotX": 0,
+            "pivotY": 0,
+            "pivotEnd": 0,
+            "pivotOffsetX": 0.0,
+            "pivotOffsetY": 0.0,
+            "pivotOffsetZ": 0.0,
+            "pivotShiftX": 0.0,
+            "pivotShiftY": 0.0,
+            "pivotShiftZ": 0.0,
+            "posX": 0.0,
+            "posY": 25.0,
+            "posZ": 1.0,
+            "rotX": 18.5,
+            "rotY": 90.0,
+            "rotZ": -163.5,
+            "scale": 100.0,
+            "thickness": 100.0,
+            "mergesInto": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "tacz_rpg",
+      "name": "Rpg",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "tacz:rpg",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "tacz_shotgun",
+      "name": "Shotgun",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "tacz:shotgun",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "kind_claymore",
+      "name": "",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "kind:claymore",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 1,
+        "entries": {
+          "1": {
+            "visible": true,
+            "alignment": "TORSO",
+            "pivotX": 0,
+            "pivotY": 0,
+            "pivotEnd": 0,
+            "pivotOffsetX": 0.0,
+            "pivotOffsetY": 0.0,
+            "pivotOffsetZ": 0.0,
+            "pivotShiftX": 0.0,
+            "pivotShiftY": 0.0,
+            "pivotShiftZ": 0.0,
+            "posX": 0.0,
+            "posY": 0.0,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 0.0,
+            "rotZ": 0.0,
+            "scale": 100.0,
+            "thickness": 100.0,
+            "mergesInto": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "kind_dagger",
+      "name": "",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "kind:dagger",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "kind_sabre",
+      "name": "",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "kind:sabre",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "kind_sickle",
+      "name": "",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "kind:sickle",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "kind_battleaxe",
+      "name": "",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "kind:battleaxe",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "kind_glaive",
+      "name": "",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "kind:glaive",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "kind_broadsword",
+      "name": "",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "kind:broadsword",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 1,
+        "entries": {
+          "1": {
+            "visible": true,
+            "alignment": "TORSO",
+            "pivotX": 0,
+            "pivotY": 0,
+            "pivotEnd": 0,
+            "pivotOffsetX": 0.0,
+            "pivotOffsetY": 0.0,
+            "pivotOffsetZ": 0.0,
+            "pivotShiftX": 0.0,
+            "pivotShiftY": 0.0,
+            "pivotShiftZ": 0.0,
+            "posX": 0.0,
+            "posY": 0.0,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 0.0,
+            "rotZ": 0.0,
+            "scale": 100.0,
+            "thickness": 100.0,
+            "mergesInto": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "kind_spear",
+      "name": "",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "kind:spear",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "kind_scythe",
+      "name": "",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "kind:scythe",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "kind_rapier",
+      "name": "",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "kind:rapier",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "kind_katana",
+      "name": "",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": true,
+      "kind": "NONE",
+      "match": "kind:katana",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 1,
+        "entries": {
+          "1": {
+            "visible": true,
+            "alignment": "HIP_LEFT",
+            "pivotX": 0,
+            "pivotY": 0,
+            "pivotEnd": -1,
+            "pivotOffsetX": 0.0,
+            "pivotOffsetY": 0.0,
+            "pivotOffsetZ": 0.0,
+            "pivotShiftX": 0.0,
+            "pivotShiftY": 0.0,
+            "pivotShiftZ": 0.0,
+            "posX": 6.75,
+            "posY": 13.5,
+            "posZ": -41.75,
+            "rotX": 169.75,
+            "rotY": -84.0,
+            "rotZ": 54.0,
+            "scale": 100.0,
+            "thickness": 100.0,
+            "mergesInto": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "kind_hammer",
+      "name": "",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "kind:hammer",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "kind_chakram",
+      "name": "",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "kind:chakram",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "kind_sai",
+      "name": "",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "kind:sai",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "kind_longsword",
+      "name": "",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "kind:longsword",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 1,
+        "entries": {
+          "1": {
+            "visible": true,
+            "alignment": "TORSO",
+            "pivotX": 0,
+            "pivotY": 0,
+            "pivotEnd": 0,
+            "pivotOffsetX": 0.0,
+            "pivotOffsetY": 0.0,
+            "pivotOffsetZ": 0.0,
+            "pivotShiftX": 0.0,
+            "pivotShiftY": 0.0,
+            "pivotShiftZ": 0.0,
+            "posX": 0.0,
+            "posY": 0.0,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 0.0,
+            "rotZ": 0.0,
+            "scale": 100.0,
+            "thickness": 100.0,
+            "mergesInto": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "kind_twinblade",
+      "name": "",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "kind:twinblade",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "kind_halberd",
+      "name": "",
+      "icon": "",
+      "source": "INTEGRATION",
+      "enabled": false,
+      "kind": "NONE",
+      "match": "kind:halberd",
+      "mergesInto": "",
+      "items": [],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    {
+      "id": "new_category",
+      "name": "TaCZ - This guns",
+      "icon": "tacz:modern_kinetic_gun#tacz:minigun",
+      "source": "USER",
+      "enabled": true,
+      "kind": "NONE",
+      "match": "",
+      "mergesInto": "",
+      "items": [
+        "tacz:modern_kinetic_gun#tacz:minigun"
+      ],
+      "captureFilter": "",
+      "excludedItems": [],
+      "entries": {
+        "count": 1,
+        "entries": {
+          "1": {
+            "visible": true,
+            "alignment": "TORSO",
+            "pivotX": 0,
+            "pivotY": 0,
+            "pivotEnd": 0,
+            "pivotOffsetX": 0.0,
+            "pivotOffsetY": 0.0,
+            "pivotOffsetZ": 0.0,
+            "pivotShiftX": 0.0,
+            "pivotShiftY": 0.0,
+            "pivotShiftZ": 0.0,
+            "posX": 17.0,
+            "posY": -33.0,
+            "posZ": 0.0,
+            "rotX": 179.0,
+            "rotY": 2.5,
+            "rotZ": -75.5,
+            "scale": 100.0,
+            "thickness": 100.0,
+            "mergesInto": ""
+          }
+        }
+      }
+    }
+  ],
+  "customItems": {
+    "minecraft:spyglass": {
+      "visible": true,
+      "alignment": "HIP_RIGHT",
+      "pivotX": 0,
+      "pivotY": 0,
+      "pivotEnd": 0,
+      "pivotOffsetX": 0.0,
+      "pivotOffsetY": 0.0,
+      "pivotOffsetZ": 0.0,
+      "pivotShiftX": 0.0,
+      "pivotShiftY": 0.0,
+      "pivotShiftZ": 0.0,
+      "posX": -9.5,
+      "posY": -3.5,
+      "posZ": -14.75,
+      "rotX": 0.0,
+      "rotY": -9.5,
+      "rotZ": 11.0,
+      "scale": 100.0,
+      "thickness": 100.0,
+      "mergesInto": ""
+    }
+  }
+}
