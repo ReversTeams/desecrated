@@ -485,7 +485,9 @@ ServerEvents.recipes(event => {
     event.shapeless(
         Item.of('reliquary:nebulous_heart'),
         [
-            'reverseeon:liquefied_terror',
+            '#concatenation:experience_item',
+            'butchery:heart',
+            'butchery:heart',
             'butchery:heart',
             'minecraft:ender_pearl',
             'minecraft:ender_pearl',
@@ -496,7 +498,9 @@ ServerEvents.recipes(event => {
     event.shapeless(
         Item.of('reliquary:slime_pearl'),
         [
-            'reverseeon:liquefied_terror',
+            '#concatenation:experience_item',
+            'fracture:blood_slime_ball',
+            'fracture:blood_slime_ball',
             'fracture:blood_slime_ball',
             'minecraft:slime_ball',
             'minecraft:slime_ball',
@@ -507,7 +511,9 @@ ServerEvents.recipes(event => {
     event.shapeless(
         Item.of('reliquary:catalyzing_gland'),
         [
-            'reverseeon:liquefied_terror',
+            '#concatenation:experience_item',
+            'biomancy:volatile_gland',
+            'biomancy:volatile_gland',
             'biomancy:volatile_gland',
             'minecraft:gunpowder',
             'minecraft:gunpowder',
@@ -518,7 +524,9 @@ ServerEvents.recipes(event => {
     event.shapeless(
         Item.of('reliquary:chelicerae'),
         [
-            'reverseeon:liquefied_terror',
+            '#concatenation:experience_item',
+            'incision:vile_fang',
+            'incision:vile_fang',
             'incision:vile_fang',
             'minecraft:spider_eye',
             'minecraft:spider_eye',
@@ -529,7 +537,9 @@ ServerEvents.recipes(event => {
     event.shapeless(
         Item.of('reliquary:bat_wing'),
         [
-            'reverseeon:liquefied_terror',
+            '#concatenation:experience_item',
+            'butchery:bat_wing',
+            'butchery:bat_wing',
             'butchery:bat_wing',
             'butchery:bat_skin',
             'butchery:bat_skin',
@@ -537,13 +547,13 @@ ServerEvents.recipes(event => {
         ]
     )
 
-    event.shapeless(
-        Item.of('clanginghowl:extraterrestrial_energy_crystal', 4),
-        [
-            'reverseeon:magnesia_crystal',
-            'clanginghowl:extraterrestrial_energy_crystal'
-        ]
-    )
+    // event.shapeless(
+    //     Item.of('clanginghowl:extraterrestrial_energy_crystal', 4),
+    //     [
+    //         'reverseeon:magnesia_crystal',
+    //         'clanginghowl:extraterrestrial_energy_crystal'
+    //     ]
+    // )
 
     event.shapeless(
         Item.of('concatenatedadditionsmachines:stickyredstone'),
@@ -822,6 +832,18 @@ ServerEvents.recipes(event => {
         ],
         {
             A: '#minecraft:planks'
+        }
+    )
+
+    event.shaped(
+        Item.of('minecraft:copper_ingot'),
+        [
+            'AAA',
+            'AAA',
+            'AAA'
+        ],
+        {
+            A: '#c:nuggets/copper'
         }
     )
 });
