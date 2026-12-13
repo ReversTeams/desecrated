@@ -1,4 +1,3 @@
-
 #Does It Tick?
 ["Living Entities Tick Settings"]
 	#If you disable this, entities will not stop ticking when they'are far from you, this mod may be useless for you too
@@ -36,7 +35,5 @@
 
 [Misc]
 	DisableOnClient = true
-	SendWarningMessageWhenPlayerLogIn = true
 	#If you disable this, entities near player bases may be affected.
 	DisableInActiveChunks = true
-

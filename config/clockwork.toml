@@ -51,7 +51,7 @@
 	# minecraft:jungle), biome tags are prefixed with # (like #minecraft:is_forest). Set the weight to 0 to disable natural
 	# spawning
 	# 
-	# Default: 30, 1, 1, minecraft:jungle, minecraft:old_growth_spruce_taiga, minecraft:old_growth_pine_taiga
+	# Default: 50, 1, 1, minecraft:jungle, minecraft:old_growth_spruce_taiga, minecraft:old_growth_pine_taiga
 	# 
 	# [!] Requires game restart to take effect.
 	BROKEN_DRAGONFLY_SPAWN = "30, 1, 1, minecraft:jungle, minecraft:old_growth_spruce_taiga, minecraft:old_growth_pine_taiga"
@@ -64,7 +64,7 @@
 	DRILL_CLOCKWORK_GEAR_AMOUNT = 1
 	# Number of blocks mined until the drill breaks
 	# 
-	# Default: 384
+	# Default: 128
 	# Range: 1 ~ 10000
 	DRILL_BLOCKS_UNTIL_BROKEN = 384
 

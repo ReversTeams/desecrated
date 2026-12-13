@@ -268,6 +268,8 @@
 		zombieVindicatorHostileConvert = true
 		#Whether Skeleton Pillagers, when summoned as hostile and without owner, will convert into their hostile counterpart, Default: true
 		skeletonPillagerHostileConvert = true
+		#Whether Zombie Mountaineers, when summoned as hostile and without owner, will convert into their hostile counterpart, Default: true
+		zombieMountaineerHostileConvert = true
 
 	[Servants."Water Servants"]
 		#Whether Water Servants can heal if summoned while wearing Abyss Robe, Default: true
