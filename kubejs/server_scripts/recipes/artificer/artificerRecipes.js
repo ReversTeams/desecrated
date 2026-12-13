@@ -264,7 +264,7 @@ ServerEvents.recipes(event => {
         ],
         {
             C: 'minecraft:leather_chestplate',
-            A: 'concatenatedadditionstools:experience_orb',
+            A: '#concatenation:experience_item',
             B: 'minecraft:amethyst_shard',
             D: '#desecrated:fate_item',
             E: 'minecraft:chainmail_chestplate'
