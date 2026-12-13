@@ -797,7 +797,7 @@
 			boneSpiderServantRangeDamage = 0.0
 
 		[Attributes."Summoned Mobs"."Brood Mother"]
-			#How much Max Health Brood Mothers have, Default: 96.0
+			#How much Max Health Brood Mothers have, Default: 128.0
 			#Range: 1.0 ~ 1.7976931348623157E308
 			broodMotherHealth = 96.0
 			#How much natural Armor Brood Mothers have, Default: 0.0

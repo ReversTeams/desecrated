@@ -5259,7 +5259,7 @@
 			tasks: [{
 				icon: "bloodyhell:star_lamp_block"
 				id: "46627B645F80A112"
-				structure: "bloodyhell:pool"
+				structure: "bloodyhell:seliora_pyramid"
 				title: "Find Seliora's Pyramid"
 				type: "structure"
 			}]

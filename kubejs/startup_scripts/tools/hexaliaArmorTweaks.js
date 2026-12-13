@@ -13,10 +13,10 @@ ItemEvents.modification(event => {
 		"setArmorProtection",
 
 		// Hexalia Bloomwrap
-		263, ["hexalia:bloomwrap_hat", 4],
-		428, ["hexalia:bloomwrap_robes", 9],
-		395, ["hexalia:bloomwrap_leggings", 7],
-		329, ["hexalia:bloomwrap_boots", 4],
+		363, ["hexalia:bloomwrap_hat", 4],
+		528, ["hexalia:bloomwrap_robes", 9],
+		495, ["hexalia:bloomwrap_leggings", 7],
+		429, ["hexalia:bloomwrap_boots", 4],
 
 		// Hexalia Moonweave
 		263, ["hexalia:moonweave_hood", 3],

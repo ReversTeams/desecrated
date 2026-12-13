@@ -319,6 +319,8 @@
 		philosophersMaceEnchantability = 20
 		#Whether tools don't break but no longer benefits, Default: true
 		philosophersMacePersist = true
+		#Whether the Philosopher's Mace causes Ancient Debris to drop Netherite Scrap directly and be affected by Fortune, Default: true
+		philosophersMaceFortuneScrap = true
 
 	["Tools & Weapons"."Blade of Ender"]
 		#How much damage Blade of Ender deals, Default: 9.0

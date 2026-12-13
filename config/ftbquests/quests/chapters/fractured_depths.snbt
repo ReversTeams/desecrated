@@ -554,7 +554,7 @@
 		}
 		{
 			dependencies: ["3EFEC14B36C83F77"]
-			entity_vis_size: 1.0f
+			entity_vis_size: 3.0f
 			id: "784AF15C4238D0F4"
 			rewards: [{
 				id: "0B7DFD98366AE59B"
@@ -563,24 +563,26 @@
 			}]
 			size: 1.15d
 			tasks: [{
-				entity: "netherman:azazel"
-				entity_use_tag: false
-				entity_vis_cycle_seconds: 0.0f
-				entity_vis_enabled: false
-				entity_vis_idle_mode: "USE_GLOBAL"
-				entity_vis_offset_x: 0.0f
-				entity_vis_offset_y: 0.0f
-				entity_vis_rotation: 0.0f
-				entity_vis_silhouette_mode: "NONE"
-				entity_vis_size: 1.0f
-				entity_vis_slim_arms: false
-				entity_vis_spin_mode: "USE_GLOBAL"
-				entity_vis_tag_cycle_mode: "USE_GLOBAL"
-				entity_vis_use_as_quest_icon: false
-				entity_vis_walk_mode: "USE_GLOBAL"
-				id: "606834364558B4C5"
-				type: "kill"
-				value: 1L
+				advancement: "netherman:kill_azazel"
+				criterion: ""
+				ftbquestsentityvis_icon: {
+					cycle_seconds: 0.0f
+					enabled: 1b
+					entity: "netherman:azazel"
+					idle_mode: "USE_GLOBAL"
+					offset_x: 0.0f
+					offset_y: 0.0f
+					rotation: 0.0f
+					silhouette_mode: "NONE"
+					size: 2.0f
+					slim_arms: 0b
+					spin_mode: "USE_GLOBAL"
+					tag_cycle_mode: "USE_GLOBAL"
+					use_as_quest_icon: 0b
+					walk_mode: "USE_GLOBAL"
+				}
+				id: "3FCA71F83818E1AB"
+				type: "advancement"
 			}]
 			title: "The Divine Chariot"
 			x: 8.0d
