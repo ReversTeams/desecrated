@@ -141,6 +141,11 @@ ServerEvents.tags('item', event => {
         'desecratedcore:organic_heart'
     ]);
 
+    add('desecrated:mana_condenser', [
+        'frozen_dominion:litany_beads',
+        'mahoutsukai:mystic_staff'
+    ]);
+
     // Should be added to core mods
     add('curios:curio', [
         "desecratedcore:moon_key_item"
