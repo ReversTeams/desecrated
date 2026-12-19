@@ -1,0 +1,16 @@
+{
+	"modPackConfig": {
+		"clusterName": "DESEC",
+		"serversTitle": "Official Server",
+		"welcomeTitle": "",
+		"welcomeMessage": "",
+		"servers": []
+	},
+	"chatConfig": {
+		"useQChat": true
+	},
+	"tabListConfig": {
+		"showNetworkPlayers": true
+	},
+	"collapsedTabs": []
+}
