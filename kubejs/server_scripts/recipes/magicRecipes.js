@@ -15,7 +15,6 @@ ServerEvents.recipes(event => {
         'concatenatedadditionsartefacts:protection_charm',
         'bloodyhell:main_blood_altar',
         'bloodyhell:unknown_portal_item',
-        'bloodyhell:blasphemite',
         'mahoutsukai:pestle',
         'mahoutsukai:mortar',
         'mahoutsukai:hammer',
@@ -59,11 +58,19 @@ ServerEvents.recipes(event => {
     //     'biomancy:primordial_cradle'
     // ]
 
+    const removeCraftingSmeltingBlasting = [
+        'bloodyhell:blasphemite'
+    ]
+
     remove.forEach(item => {
         event.remove({ output: item })
     })
     removeCraftingShaped.forEach(item => {
         event.remove({ output: item, type: 'minecraft:crafting_shaped' })
+    })
+    removeCraftingSmeltingBlasting.forEach(item => {
+        event.remove({ output: item, type: 'minecraft:smelting' })
+        event.remove({ output: item, type: 'minecraft:blasting' })
     })
     // removeCraftingShapeless.forEach(item => {
     //     event.remove({ output: item, type: 'minecraft:crafting_shapeless' })

@@ -4,6 +4,8 @@
     "maxSlideDisplayTimeMs": 8000,
     "fadeInDurationMs": 300,
     "fadeOutDurationMs": 300,
+    "overlayFadeInMs": 300,
+    "overlayFadeOutMs": 200,
     "overlayOpacity": 0.4,
     "textOpacity": 1.0,
     "imageOpacity": 0.6,
@@ -14,7 +16,6 @@
     "enableOverlay": true,
     "enableImage": true,
     "enableDailySummaryScreen": true,
-    "useFactsApi": true,
     "userContentReplaces": false,
     "hideChatWhenSleeping": true,
     "hideHudMessagesWhenSleeping": true,
@@ -241,10 +242,11 @@
   "ui": {
     "theme": "classic",
     "wellRestedHudPosition": "left",
+    "wellRestedHudStyle": "moonlight",
     "hideWellRestedHud": false,
     "hideSleepingPlayersHud": false,
     "summaryScale": 0,
-    "summaryStyle": "picture"
+    "showComfortTooltip": true
   },
   "integrations": {
     "sereneSeasons": true,

@@ -3,13 +3,13 @@ type = fancymenu_layout
 layout-meta {
   identifier = welcomescreen_update
   render_custom_elements_behind_vanilla = false
-  last_edited_time = 1797140167716
+  last_edited_time = 1798177525983
   is_enabled = true
   randommode = false
   randomgroup = 1
   randomonlyfirsttime = false
   layout_index = 0
-  [loading_requirement_container_meta:45dd57fd-bd8e-4f4a-bfef-ccca9fe97e3d-1797140057108] = [groups:][instances:]
+  [loading_requirement_container_meta:2bcb4e9d-0c6d-4f75-9cc8-28204946a0c0-1798177410978] = [groups:][instances:]
 }
 
 menu_background {
@@ -673,8 +673,8 @@ element {
   anchor_point_element = 22586fa0-6397-418a-8b9c-1667ffcb7277-1761669299899
   x = -2
   y = 13
-  width = 71
-  height = 25
+  width = 46
+  height = 27
   stay_on_screen = true
   element_loading_requirement_container_identifier = 0b91ee0f-7702-40f0-9f4f-b720f93529f2-1761669800699
   [loading_requirement_container_meta:0b91ee0f-7702-40f0-9f4f-b720f93529f2-1761669800699] = [groups:][instances:]
@@ -708,7 +708,7 @@ element {
   advanced_vertical_tilt_degrees = 0.0
   horizontal_tilt_degrees = 0.0
   advanced_horizontal_tilt_degrees = 0.0
-  source = [source:local]/config/fancymenu/assets/desecrated_title_small.png
+  source = [source:local]/config/fancymenu/assets/event-titles/desecratedwinter.png
   repeat_texture = false
   nine_slice_texture = false
   nine_slice_texture_border_x = 5
@@ -1033,7 +1033,7 @@ element {
 
 element {
   interactable = true
-  source = 12/13/2026 - 1.4.0 "Restored Skies"%n%11/25/2026 - 1.3.2-1%n%11/24/2026 - 1.3.2%n%11/15/2026 - 1.3.1%n%11/01/2026 - 1.3.0 "Overflowing Red"%n%10/27/2026 - 1.2.2%n%10/26/2026 - 1.2.1%n%10/25/2026 - 1.2.0 "Crescent Calling"%n%10/21/2026 - 1.1.1%n%10/20/2026 - 1.1.0 "Blood Festival"%n%10/04/2026 - 1.0.0 "Flesh and Blood"%n%09/27/2026 - 0.9.0%n%09/04/2026 - 0.6.4%n%08/30/2026 - 0.6.3%n%08/25/2026 - 0.6.1%n%08/22/2026 - 0.6.0%n%08/18/2026 - 0.5.8%n%08/15/2026 - 0.5.7%n%08/13/2026 - 0.5.6%n%08/11/2026 - 0.5.5%n%08/01/2026 - 0.5.0%n%07/23/2026 - 0.4.0%n%07/15/2026 - 0.3.0%n%07/14/2026 - 0.2.0%n%07/12/2026 - 0.1.0%n%07/10/2026 - 0.07%n%07/08/2026 - 0.06%n%06/25/2026 - 0.0.5%n%06/20/2026 - 0.0.4%n%06/18/2026 - 0.0.3
+  source = 12/25/2026 - 1.4.1 "Frostbound"%n%12/19/2026 - 1.4.0-1%n%12/13/2026 - 1.4.0 "Restored Skies"%n%11/25/2026 - 1.3.2-1%n%11/24/2026 - 1.3.2%n%11/15/2026 - 1.3.1%n%11/01/2026 - 1.3.0 "Overflowing Red"%n%10/27/2026 - 1.2.2%n%10/26/2026 - 1.2.1%n%10/25/2026 - 1.2.0 "Crescent Calling"%n%10/21/2026 - 1.1.1%n%10/20/2026 - 1.1.0 "Blood Festival"%n%10/04/2026 - 1.0.0 "Flesh and Blood"%n%09/27/2026 - 0.9.0%n%09/04/2026 - 0.6.4%n%08/30/2026 - 0.6.3%n%08/25/2026 - 0.6.1%n%08/22/2026 - 0.6.0%n%08/18/2026 - 0.5.8%n%08/15/2026 - 0.5.7%n%08/13/2026 - 0.5.6%n%08/11/2026 - 0.5.5%n%08/01/2026 - 0.5.0%n%07/23/2026 - 0.4.0%n%07/15/2026 - 0.3.0%n%07/14/2026 - 0.2.0%n%07/12/2026 - 0.1.0%n%07/10/2026 - 0.07%n%07/08/2026 - 0.06%n%06/25/2026 - 0.0.5%n%06/20/2026 - 0.0.4%n%06/18/2026 - 0.0.3
   source_mode = direct
   shadow = true
   enable_scrolling = true
@@ -1120,7 +1120,7 @@ element {
 
 element {
   interactable = true
-  source = No current active event.
+  source = New Frostbound Challenge questline: rival legendary creatures of the frost and holiday seasons for exclusive rewards.
   source_mode = direct
   shadow = true
   enable_scrolling = true
@@ -1152,7 +1152,7 @@ element {
   auto_sizing = false
   auto_sizing_base_screen_width = 2560
   auto_sizing_base_screen_height = 1480
-  auto_sizing_base_gui_scale = 0.0
+  auto_sizing_base_gui_scale = 5.0
   sticky_anchor = false
   anchor_point = element
   anchor_point_element = 1eac3906-70b0-4d33-ae9d-cbbd71f25cad-1761669800699

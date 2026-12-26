@@ -85,6 +85,19 @@ freezeWardSeconds = 60
 	#PL: Jak czesto Szronotkacz-Straznik rzuca krag, w tickach (240 = 12 s; zwykly 200, Dreczyciel 140).
 	#Range: 40 ~ 2400
 	rimeweaverWardenRingTicks = 240
+	#Velkhar's attack variety: an attack he has not used for a while weighs more in his choice,
+	#the most overdue first, and he never picks the same attack twice running (unless it is
+	#all he can do). Ranges, cooldowns, damage and timing are unchanged.
+	#Off: the old flat draw, where a rare attack could miss a whole phase.
+	velkharAttackVariety = true
+	#Damage in all (one wind-up) that breaks a Rimeweaver's spell: bolts, thorns, rite or circle.
+	#PL: Laczne obrazenia w trakcie rzucania, ktore przerywaja czar Szronotkacza (odlamki, kolce, rytual, krag).
+	#Range: 0.1 ~ 100.0
+	rimeweaverBreakDamage = 2.0
+	#Ticks after a broken spell (after its reel) in which no blow breaks his next one (no stun-lock). 90 = 4.5 s; 0 = none.
+	#PL: Ticki po przerwanym czarze (po zatoczeniu), w ktorych kolejny cios nie przerywa nastepnego czaru. 90 = 4,5 s; 0 = brak.
+	#Range: 0 ~ 1200
+	rimeweaverBreakGuardTicks = 90
 
 #Damage multipliers. 1.0 is as shipped. See the class note:
 #an attack's own multiplier and its phase multiplier both apply.
@@ -308,6 +321,44 @@ freezeWardSeconds = 60
 	#pierwszej. Druga szarża z furii, tuż po pierwszej, liczy się jako ta sama.
 	#Range: 0 ~ 6000
 	monstrosityChargeGapTicks = 300
+	#Velkhar as the Twin Blades (his second phase after the sword is torn in two): the most one blow
+	#takes off him outside the window a parry opens (after his armour). 10 until 18.12.2026.
+	#Range: 0.1 ~ 10000.0
+	twinBladeHitCap = 4.0
+	#... and the most he loses in one second (20 ticks) outside that window, times his party health
+	#factor. 30 until 18.12.2026.
+	#Range: 0.1 ~ 10000.0
+	twinBladeSecondCap = 10.0
+	#... while the window is open - a shield raised in time turned one of his twin blows: he reels,
+	#his guard broken - the most one blow takes (after his armour).
+	#Range: 0.1 ~ 10000.0
+	twinBladeOpenHitCap = 16.0
+	#... and the most he loses in one second while it is open, times his party health factor.
+	#Range: 0.1 ~ 10000.0
+	twinBladeOpenSecondCap = 30.0
+	#How long that window stays open after the parry, in ticks (20 = a second; his reel is 40).
+	#0 = a parry opens nothing.
+	#Range: 0 ~ 1200
+	twinBladeOpenTicks = 40
+	#The Turnkey's last ring (his last 50 health, where only his keys can hurt him): how many of his key volleys
+	#you must break IN FULL (every key of one throw struck down, none turned in its lock) before the ward
+	#drops and he can be hurt and killed like anything else. 1 = one volley is enough (default).
+	#Range: 1 ~ 10
+	turnkeyKeyVolleysToBreak = 1
+	#How often the Ice Monstrosity picks a blow of its fists or feet when it could also throw,
+	#breathe, rain down or march on you (0..1). Its ranged attacks still come whenever nothing
+	#is within its reach. 0 draws everything by its own weight (the old draw). Server side.
+	#PL: Jak często Monstrualność wybiera cios wręcz, gdy ma do wyboru też atak z dystansu
+	#(0..1). Gdy nikt nie stoi w zasięgu pięści, ataki z dystansu działają jak dotąd. 0 = stare
+	#losowanie według samych wag.
+	#Range: 0.0 ~ 1.0
+	monstrosityMeleeShare = 0.7
+	#Multiplies the Ice Monstrosity's waits after its ranged attacks (javelin, geyser,
+	#avalanche, swarm, slab, march, roar, breath). 1 keeps the old waits. Server side.
+	#PL: Mnoży czas odnowienia ataków Monstrualności z dystansu (oszczep, gejzer, lawina, rój,
+	#płyta, marsz, ryk, oddech). 1 = dawne czasy.
+	#Range: 0.25 ~ 5.0
+	monstrosityRangedCooldownScale = 1.75
 
 #The players' side: the weapons this mod gives. For packs whose other gear hits far harder.
 #1.0 is as shipped. Must match across a server.
@@ -337,6 +388,21 @@ freezeWardSeconds = 60
 	#(0.05 = +5%; tylko z zainstalowanym Iron's Spells).
 	#Range: 0.0 ~ 1.0
 	rimeboundFocusIcePower = 0.05
+	#Gloamrime Blade: the Shadowstep's cooldown, ticks. PL: Ostrze Zmroku: odnowienie Kroku w Cien, w tickach.
+	#Range: 20 ~ 2400
+	gloamStepCooldown = 160
+	#Rimebound Focus, released before the full charge: damage of the single lance (times weapons.weaponSkillDamage).
+	#Cooldown 1.3 s, so 12 is about 9 per second. Was 21 up to 1.2.10 (about 16 per second, above the bows and swords of its tier).
+	#PL: Rimebound Focus puszczony przed pelnym ladowaniem: obrazenia pojedynczej lancy (razy weaponSkillDamage).
+	#Odnowienie 1,3 s, wiec 12 to ok. 9 na sekunde. Do 1.2.10 bylo 21 (ok. 16 na sekunde, ponad lukami i mieczami tego tieru).
+	#Range: 0.0 ~ 200.0
+	rimeboundFocusLance = 12.0
+	#Rimebound Focus, full charge: damage of EACH of the five bolts of the fan (times weapons.weaponSkillDamage).
+	#Point blank, several of them can land on one foe. Was 4.2 up to 1.2.10.
+	#PL: Rimebound Focus, pelne ladowanie: obrazenia KAZDEGO z pieciu pociskow wachlarza (razy weaponSkillDamage).
+	#Z bliska kilka moze trafic jednego wroga. Do 1.2.10 bylo 4,2.
+	#Range: 0.0 ~ 100.0
+	rimeboundFocusFanBolt = 3.0
 
 #The citadel's defenders. Must match across a server.
 [court]
@@ -713,10 +779,10 @@ freezeWardSeconds = 60
 	#PL: Linka Latarnika: ile obrazen od kazdego upadku odejmuje ponad swoja ochrone (0.10 = -10%).
 	#Range: 0.0 ~ 0.9
 	lifelineFallCut = 0.1
-	#Night Lens: how far foes are outlined for its wearer alone (client).
-	#PL: Soczewka Nocy: z jakiej odleglosci wrogowie maja obrys tylko dla noszacego (klient).
-	#Range: 4.0 ~ 64.0
-	lensRadius = 16.0
+	#Night Lens: how far foes are outlined for its wearer alone, by night only (client; at most 10).
+	#PL: Soczewka Nocy: z jakiej odleglosci wrogowie maja obrys tylko dla noszacego, tylko w nocy (klient; najwyzej 10).
+	#Range: 4.0 ~ 10.0
+	lensRadius = 10.0
 	#Night Lens: a foe behind you within this many blocks is told by a sound and a line (0: never).
 	#PL: Soczewka Nocy: wrog za plecami w tylu blokach - dzwiek i napis (0: nigdy).
 	#Range: 0.0 ~ 32.0
@@ -983,6 +1049,30 @@ freezeWardSeconds = 60
 	#(zostaje jego wlasny lont, gdy dluzszy).
 	#Range: 1 ~ 600
 	dynamiteCatchFuse = 80
+	#Sovereign's Signet, Rimewalk: the burst of cold when its bearer takes a blow - damage to each foe near (1-2 around this; times weapons.weaponSkillDamage; bosses keep their damage caps). 0 = the burst only slows.
+	#PL: Sygnet, Lodowy slad: wybuch zimna, gdy nosiciel dostanie cios - obrazenia kazdego wroga obok (1-2 wokol tej wartosci; razy weapons.weaponSkillDamage; bossowie zachowuja limity). 0 = wybuch tylko spowalnia.
+	#Range: 0.0 ~ 50.0
+	signetWakeDamage = 1.5
+	#Rimewalk: ticks before the burst of cold can answer another blow.
+	#PL: Lodowy slad: ile tickow zanim wybuch zimna odpowie na kolejny cios.
+	#Range: 20 ~ 2400
+	signetWakeCooldown = 160
+	#Rimewalk: the least damage (after armour) of a blow that sets the burst off.
+	#PL: Lodowy slad: najmniejsze obrazenia (po pancerzu) ciosu, ktory wyzwala wybuch.
+	#Range: 0.5 ~ 100.0
+	signetWakeThreshold = 4.0
+	#Rimewalk: how far from the bearer the burst reaches, in blocks.
+	#PL: Lodowy slad: zasieg wybuchu od nosiciela, w blokach.
+	#Range: 1.0 ~ 8.0
+	signetWakeRadius = 3.2
+	#Night Lens: how long a foe behind a wall stays outlined (client, seconds).
+	#PL: Soczewka Nocy: jak dlugo wrog za sciana ma obrys (klient, sekundy).
+	#Range: 1 ~ 60
+	lensGlowSeconds = 4
+	#Night Lens: after the outline ends, how long before the same foe may be outlined again (client, seconds).
+	#PL: Soczewka Nocy: po koncu obrysu - po ilu sekundach ten sam wrog moze dostac obrys ponownie (klient, sekundy).
+	#Range: 0 ~ 600
+	lensCooldownSeconds = 30
 
 #The Herald of Winter. Must match across a server.
 [herald]
@@ -1040,6 +1130,14 @@ freezeWardSeconds = 60
 	#Eiry (klawisz pocisku, domyslnie R).
 	#Range: 0.5 ~ 60.0
 	eiraRiderBlastCooldownSeconds = 3.5
+	#Chance per player's blow that a dragon scale falls off the raid's Eira while she is down (phase 2).
+	#PL: Szansa na kazdy cios gracza, ze z Eiry z najazdu odpadnie luska (faza 2, gdy jest na ziemi).
+	#Range: 0.0 ~ 1.0
+	eiraScaleDropChance = 0.1
+	#Most scales that fall off one raid Eira in the fight (the loot table's scales at her death come on top).
+	#PL: Maksymalnie lusek odpadajacych z jednej Eiry w walce (drop ze smierci dochodzi osobno).
+	#Range: 0 ~ 64
+	eiraScaleMax = 8
 
 #A young tamed Eira (hatched from her egg) helping her owner in a fight while she grows. She strikes
 #only what her owner is fighting (what he struck or what struck him), never a player, nothing tamed,
@@ -1205,6 +1303,49 @@ freezeWardSeconds = 60
 	#PL: Najjasniejsze swiatlo blokow naturalnego spawnu dzikiego Cienia (obecnie spawnu naturalnego nie ma). 0 = calkowita ciemnosc.
 	#Range: 0 ~ 15
 	maxBlockLight = 3
+	#The Shades' Weight: every WILD Shade (one with no shepherd) within this many blocks of a player is a charge of the
+	#effect Shade Weight on them. 0 = off. The Shepherd's own shades do not count.
+	#PL: Ciezar Cieni: kazdy DZIKI Cien (bez pasterza) w tym promieniu (bloki) od gracza to ladunek efektu Ciezar Cienia. 0 = wylaczone.
+	#Range: 0.0 ~ 48.0
+	weightRadius = 16.0
+	#The share every charge of Shade Weight takes off the damage the player deals (0.1 = 10%).
+	#PL: Ile obrazen gracza odejmuje kazdy ladunek Ciezaru Cienia (0.1 = 10%).
+	#Range: 0.0 ~ 1.0
+	weightPer = 0.1
+	#The most charges of Shade Weight (5 at weightPer 0.1 = half the damage).
+	#PL: Najwiecej ladunkow Ciezaru Cienia (5 przy weightPer 0.1 = polowa obrazen).
+	#Range: 1 ~ 10
+	weightMax = 5
+	#The Shade Shepherd's herd shield as it was before 10.12.2026: 16% a shade of his herd, at most 96%, and from 7 shades on
+	#no blow over 1. False (shipped): shepherdShieldMax spread over his largest herd.
+	#PL: Tarcza stada Pasterza jak przed 10.12.2026 (16% za cien, max 96%, od 7 cieni cios najwyzej 1). False: shepherdShieldMax rozlozone na najwieksze stado.
+	shepherdOldShield = false
+	#The Shade Shepherd's own herd shield with the largest herd he can keep (7 shades alone, 2 more for every other
+	#fighter): each living shade of his takes off shepherdShieldMax / that herd, at most shepherdShieldMax in all
+	#(0.9: alone 12.9% a shade). Unused with shepherdOldShield.
+	#PL: Wlasna tarcza stada Pasterza przy najwiekszym stadzie, jakie moze miec (7 cieni solo, +2 za kazdego
+	#kolejnego gracza): kazdy zywy cien odejmuje shepherdShieldMax / to stado, razem najwyzej shepherdShieldMax.
+	#Range: 0.0 ~ 0.95
+	shepherdShieldMax = 0.9
+	#The Shade Shepherd keeps off whoever stands this near (blocks) a BURNING campfire: he does not walk in and does not
+	#swing his crook, and when they are close he dashes away (unless cornered: then he fights). From afar he still blows
+	#that fire out, calls and sends his herd. 0 = off (as before 10.12.2026).
+	#PL: Pasterz Cieni trzyma sie z dala od gracza stojacego tak blisko (bloki) PALACEGO sie ogniska: nie podchodzi, nie bije
+	#laska, a gdy gracz jest blisko, odskakuje dashem (chyba ze nie ma dokad - wtedy walczy). Z dystansu dalej gasi to
+	#ognisko, przywoluje i wysyla cienie. 0 = wylaczone.
+	#Range: 0.0 ~ 16.0
+	shepherdFireRadius = 4.0
+	#Ticks between two of his dashes away from a burning fire (20 = 1 s).
+	#PL: Ticki miedzy dwoma odskokami Pasterza od palacego sie ogniska (20 = 1 s).
+	#Range: 10 ~ 1200
+	shepherdFireDashCooldown = 60
+	#Within the Shade Shepherd's crook reach (5.2 blocks) with his crook or hook ready, his calls from afar (his herd sent,
+	#his herd called while he still has some, his breath at a fire, the pulse) weigh this share of what they did. 1 = as
+	#before 11.12.2026; 0 = in his reach only his crook (and his ram, his renewal, his retreats).
+	#PL: W zasiegu laski Pasterza (5,2 bloku), gdy laska lub hak sa gotowe, jego ataki z dystansu (wyslanie stada,
+	#przywolanie, gdy ma jeszcze cienie, zdmuchniecie ogniska, puls) waza tyle, co wczesniej razy ta liczba. 1 = jak dawniej.
+	#Range: 0.0 ~ 1.0
+	shepherdMeleeBias = 0.6
 
 #The wild Frostmaw hounds of the winter forests (biome tag frozen_dominion:has_wild_frostmaw). Must match across a server.
 [wildFrostmaw]
@@ -1389,6 +1530,58 @@ freezeWardSeconds = 60
 	#PL: Zar z jedzenia ponad tabela datapacka: "przedmiot=punkty" albo "#tag=punkty". Wpis z configu
 	#wygrywa z datapackiem (0 = nic). Pusta lista: tylko datapack.
 	food = []
+	#Hearth Ember (the chestplate enchantment) also slows the burning of Maren's Ember while it holds off the
+	#Stormcrown's Chill (both kinds: drainChillTicks and drainHeartChillTicks): this share of the rate off per level
+	#(0.15: I 85%, II 70%, III 55% of the rate). The rate never falls below 25% of the base. 0 = off.
+	#PL: Zar Ogniska (zaklecie na napiersnik) wolniej tez spala Zar Maren, gdy ten chroni przed Chlodem Korony
+	#(oba rodzaje): tyle tempa mniej na poziom (0.15: I 85%, II 70%, III 55%). Nie mniej niz 25% bazowego. 0 = wylaczone.
+	#Range: 0.0 ~ 0.25
+	emberDrainSlowPerLevel = 0.15
+	#The same multiplier in stage 1 of the citadel (the Dungeons): in place of citadelDrainMultiplier,
+	#which stays for a place of the citadel whose stage is not known (the throne hall, a way no room was seen on).
+	#Each next stage burns the ember faster, the Depths' caves far the most (user, 11.12.2026). With the Chill's own 1.3
+	#and drainChillTicks 96 (100 points) the defaults 1.0 / 1.3 / 1.7 / 2.2 / 3.0 last 369 / 284 / 217 / 168 / 123 s.
+	#PL: Ten sam mnoznik w etapie 1 cytadeli (Lochy) - zamiast citadelDrainMultiplier, ktory zostaje
+	#dla miejsca cytadeli o nieznanym etapie (sala tronowa, przejscie, w ktorym nie widziano pokoju).
+	#Kazdy kolejny etap pali zar szybciej, jaskinie Glebi najbardziej.
+	#Range: 0.1 ~ 10.0
+	citadelDrainMultiplierStage1 = 1.0
+	#The same multiplier in stage 2 of the citadel (the Crypts): in place of citadelDrainMultiplier,
+	#which stays for a place of the citadel whose stage is not known (the throne hall, a way no room was seen on).
+	#Each next stage burns the ember faster, the Depths' caves far the most (user, 11.12.2026). With the Chill's own 1.3
+	#and drainChillTicks 96 (100 points) the defaults 1.0 / 1.3 / 1.7 / 2.2 / 3.0 last 369 / 284 / 217 / 168 / 123 s.
+	#PL: Ten sam mnoznik w etapie 2 cytadeli (Krypty) - zamiast citadelDrainMultiplier, ktory zostaje
+	#dla miejsca cytadeli o nieznanym etapie (sala tronowa, przejscie, w ktorym nie widziano pokoju).
+	#Kazdy kolejny etap pali zar szybciej, jaskinie Glebi najbardziej.
+	#Range: 0.1 ~ 10.0
+	citadelDrainMultiplierStage2 = 1.3
+	#The same multiplier in stage 3 of the citadel (the Court): in place of citadelDrainMultiplier,
+	#which stays for a place of the citadel whose stage is not known (the throne hall, a way no room was seen on).
+	#Each next stage burns the ember faster, the Depths' caves far the most (user, 11.12.2026). With the Chill's own 1.3
+	#and drainChillTicks 96 (100 points) the defaults 1.0 / 1.3 / 1.7 / 2.2 / 3.0 last 369 / 284 / 217 / 168 / 123 s.
+	#PL: Ten sam mnoznik w etapie 3 cytadeli (Dwor) - zamiast citadelDrainMultiplier, ktory zostaje
+	#dla miejsca cytadeli o nieznanym etapie (sala tronowa, przejscie, w ktorym nie widziano pokoju).
+	#Kazdy kolejny etap pali zar szybciej, jaskinie Glebi najbardziej.
+	#Range: 0.1 ~ 10.0
+	citadelDrainMultiplierStage3 = 1.7
+	#The same multiplier in stage 4 of the citadel (the Storm): in place of citadelDrainMultiplier,
+	#which stays for a place of the citadel whose stage is not known (the throne hall, a way no room was seen on).
+	#Each next stage burns the ember faster, the Depths' caves far the most (user, 11.12.2026). With the Chill's own 1.3
+	#and drainChillTicks 96 (100 points) the defaults 1.0 / 1.3 / 1.7 / 2.2 / 3.0 last 369 / 284 / 217 / 168 / 123 s.
+	#PL: Ten sam mnoznik w etapie 4 cytadeli (Burza) - zamiast citadelDrainMultiplier, ktory zostaje
+	#dla miejsca cytadeli o nieznanym etapie (sala tronowa, przejscie, w ktorym nie widziano pokoju).
+	#Kazdy kolejny etap pali zar szybciej, jaskinie Glebi najbardziej.
+	#Range: 0.1 ~ 10.0
+	citadelDrainMultiplierStage4 = 2.2
+	#The same multiplier in stage 5 of the citadel (the Depths): in place of citadelDrainMultiplier,
+	#which stays for a place of the citadel whose stage is not known (the throne hall, a way no room was seen on).
+	#Each next stage burns the ember faster, the Depths' caves far the most (user, 11.12.2026). With the Chill's own 1.3
+	#and drainChillTicks 96 (100 points) the defaults 1.0 / 1.3 / 1.7 / 2.2 / 3.0 last 369 / 284 / 217 / 168 / 123 s.
+	#PL: Ten sam mnoznik w etapie 5 cytadeli (Glebia) - zamiast citadelDrainMultiplier, ktory zostaje
+	#dla miejsca cytadeli o nieznanym etapie (sala tronowa, przejscie, w ktorym nie widziano pokoju).
+	#Kazdy kolejny etap pali zar szybciej, jaskinie Glebi najbardziej.
+	#Range: 0.1 ~ 10.0
+	citadelDrainMultiplierStage5 = 3.0
 
 #The Wedding Coin and the well in the citadel's yard. Must match across a server.
 #PL: Moneta weselna i studnia na dziedzincu cytadeli.
@@ -1436,4 +1629,70 @@ freezeWardSeconds = 60
 	#PL: Jak wysoko nad ziemia (albo woda) pod soba moga wzniesc sie latajace sanie, w blokach.
 	#Range: 4 ~ 127
 	flightHeight = 40
+
+#Wild bosses and minibosses: out of a spawn egg, a spawner or /summon, not placed by a structure of the mod.
+[wildBosses]
+	#True: they say their voice lines and their words show in the chat, as the ones in the structures do.
+	#False (default, since 13.12.2026): they say nothing - their roars, cries and blows stay.
+	#PL: Dzicy bossowie i minibossowie (z jajka, spawnera lub /summon). True: mowia swoje kwestie i pisza na czacie
+	#jak ci w strukturach. False (domyslnie): milcza - ryki, okrzyki i ciosy zostaja.
+	speak = false
+
+#The Ice Monstrosity. Must match across a server.
+[iceMonstrosity]
+	#Blasts of TNT, a TNT minecart or dynamite (this mod's thrown dynamite, other mods' entities named
+	#*tnt* or *dynamite*) - not a creeper's, not a mob's - land on the Ice Monstrosity this many times
+	#harder, and its ceilings for such a blast (one blow, one second) grow as much, the prison's shut
+	#ceiling too. 1 = as any other blow.
+	#PL: Wybuch TNT, wagonika z TNT albo dynamitu (rzucany dynamit tego moda, encje innych modow z
+	#*tnt* lub *dynamite* w nazwie) - nie creepera, nie moba - rani Monstrualnosc tyle razy mocniej, a jej
+	#limity obrazen dla takiego wybuchu (cios, sekunda) rosna tak samo, takze zamkniete w wiezieniu.
+	#1 = jak kazdy inny cios.
+	#Range: 1.0 ~ 20.0
+	dynamiteDamageMultiplier = 4.0
+
+#The Stillbows' pace: how much longer each archer waits between its shots and its abilities.
+#PL: Tempo lucznikow Stillbow: ile razy dluzej kazdy lucznik czeka miedzy strzalami i umiejetnosciami.
+[archerPace]
+	#1.0 = as before 11.12.2026; 1.5 = half as long again between rounds (the draw and its warning
+	#stay as they are, only the wait after grows). Applies to every Stillbow (also those on the iceberg
+	#and over the Rift).
+	#PL: 1,0 = jak przed 11.12.2026; 1,5 = o polowe dluzej miedzy seriami (naciaganie i jego zapowiedz
+	#bez zmian, rosnie tylko przerwa po). Dotyczy kazdego Stillbowa (tez na gorze lodowej i nad Rozpadlina).
+	#Range: 1.0 ~ 4.0
+	pace = 1.5
+
+#The heart under the kennels (the drift's maze): it beats, and every beat sends its cold through the whole
+#maze - more the nearer you are. A burning campfire near you keeps it off. Must match across a server.
+#PL: Serce pod Psiarnia (labirynt pod zaspa): kazde uderzenie posyla mroz przez caly labirynt, tym mocniej,
+#im blizej serca. Plonace ognisko obok chroni.
+[driftHeart]
+	#Ticks between two beats (60 = one every 3 seconds).
+	#PL: Ticki miedzy uderzeniami (60 = co 3 sekundy).
+	#Range: 10 ~ 1200
+	pulseTicks = 60
+	#Ticks of the heart's frost a beat puts into one standing at the heart. Frozen through at freezeTicks;
+	#after that its bite starts (half a heart, doubling every 2.5 s) until a fire or leaving the maze.
+	#PL: Ile tickow mrozu daje jedno uderzenie stojacemu przy sercu. Po freezeTicks zamarzniecie i
+	#rosnace ugryzienie (pol serca, podwaja sie co 2,5 s) - az do ogniska albo wyjscia z labiryntu.
+	#Range: 0 ~ 10000
+	pulseNear = 36
+	#The same at the reach's end and further (the far corners of the maze).
+	#PL: To samo na koncu zasiegu i dalej (dalekie zakatki labiryntu).
+	#Range: 0 ~ 10000
+	pulseFar = 10
+	#Blocks from the heart at which a beat is down to pulseFar (straight line, through the walls).
+	#PL: Odleglosc od serca (w linii prostej), na ktorej uderzenie slabnie do pulseFar.
+	#Range: 1.0 ~ 128.0
+	reach = 24.0
+	#Blocks from a burning campfire within which the heart's cold does not reach you and its frost
+	#thaws (two ticks of it a tick).
+	#PL: Promien wokol plonacego ogniska, w ktorym mroz serca nie dziala i odmarza (2 ticki na tick).
+	#Range: 1.0 ~ 16.0
+	hearthRadius = 4.5
+	#Ticks of frost at which one is frozen through (140 = 7 seconds of frost; reached after
+	#about 4 beats at the heart, 14 in the far corners).
+	#PL: Ile tickow mrozu do zamarzniecia (140; przy sercu ok. 4 uderzenia, w dalekich katach ok. 14).
+	#Range: 20 ~ 10000
+	freezeTicks = 140
 
