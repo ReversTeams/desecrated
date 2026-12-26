@@ -4077,6 +4077,60 @@
         "minecraft:overworld",
         "fracture:flesh_dimension"
       ]
+    },
+    {
+      "id": "vardeex_christmas_bosses:frost_peak_spire",
+      "displayName": "Frost Peak Spire",
+      "isVanilla": false,
+      "dimensions": [
+        "minecraft:overworld",
+        "fracture:flesh_dimension"
+      ]
+    },
+    {
+      "id": "vardeex_christmas_bosses:gingerbread_cottage",
+      "displayName": "Gingerbread Cottage",
+      "isVanilla": false,
+      "dimensions": [
+        "minecraft:overworld",
+        "fracture:flesh_dimension"
+      ]
+    },
+    {
+      "id": "vardeex_christmas_bosses:krampus_shrine",
+      "displayName": "Krampus Shrine",
+      "isVanilla": false,
+      "dimensions": [
+        "minecraft:overworld",
+        "fracture:flesh_dimension"
+      ]
+    },
+    {
+      "id": "vardeex_christmas_bosses:snow_king_palace",
+      "displayName": "Snow King Palace",
+      "isVanilla": false,
+      "dimensions": [
+        "minecraft:overworld",
+        "fracture:flesh_dimension"
+      ]
+    },
+    {
+      "id": "vardeex_christmas_bosses:toy_factory",
+      "displayName": "Toy Factory",
+      "isVanilla": false,
+      "dimensions": [
+        "minecraft:overworld",
+        "fracture:flesh_dimension"
+      ]
+    },
+    {
+      "id": "vardeex_christmas_bosses:yeti_lair",
+      "displayName": "Yeti Lair",
+      "isVanilla": false,
+      "dimensions": [
+        "minecraft:overworld",
+        "fracture:flesh_dimension"
+      ]
     }
   ],
   "tags": [

@@ -41,6 +41,9 @@ If you wish to contribute to the modpack, please follow the contribution guideli
 
 #### Contributors
 - Ink Disorder
+- Lily
+- Minerva
+- Sirghostvonghost
 
 #### Special Thanks for Collaboration
 AgusDropOut - Bloody Hell Developer

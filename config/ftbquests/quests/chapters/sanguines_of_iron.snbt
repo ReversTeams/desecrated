@@ -46,8 +46,8 @@
 			image: "celestisynth:textures/entity/visuals/keres_pulse.png"
 			rotation: 0.0d
 			width: 2.5d
-			x: 0.0d
-			y: -9.5d
+			x: -0.5d
+			y: -10.0d
 		}
 	]
 	order_index: 1
@@ -287,8 +287,8 @@
 				id: "4E99896113E28D29"
 				type: "advancement"
 			}]
-			x: -3.5d
-			y: -6.0d
+			x: -4.5d
+			y: -6.5d
 		}
 		{
 			dependencies: ["1CE2E59DF8AB13AF"]
@@ -314,8 +314,8 @@
 				id: "0EE74D85B656CFC8"
 				type: "advancement"
 			}]
-			x: -0.5d
-			y: -6.0d
+			x: -2.5d
+			y: -6.5d
 		}
 		{
 			dependencies: ["1CE2E59DF8AB13AF"]
@@ -341,8 +341,8 @@
 				id: "0B6405B87722160E"
 				type: "advancement"
 			}]
-			x: 1.0d
-			y: -6.0d
+			x: -1.0d
+			y: -6.5d
 		}
 		{
 			dependencies: ["1CE2E59DF8AB13AF"]
@@ -368,8 +368,8 @@
 				id: "7BBA8CD4284F75A1"
 				type: "advancement"
 			}]
-			x: 2.5d
-			y: -6.0d
+			x: 0.5d
+			y: -6.5d
 		}
 		{
 			dependencies: ["1CE2E59DF8AB13AF"]
@@ -442,7 +442,7 @@
 				}
 			]
 			x: -2.0d
-			y: -6.0d
+			y: -4.5d
 		}
 		{
 			dependencies: ["1CE2E59DF8AB13AF"]
@@ -467,8 +467,8 @@
 				id: "21578304A4C91B69"
 				type: "advancement"
 			}]
-			x: 5.5d
-			y: -6.0d
+			x: 3.5d
+			y: -6.5d
 		}
 		{
 			dependencies: ["58A84DDA66A0816D"]
@@ -493,12 +493,11 @@
 				id: "403CECD8A6BBBC03"
 				type: "advancement"
 			}]
-			x: 7.0d
-			y: -6.5d
+			x: 5.0d
+			y: -7.0d
 		}
 		{
 			dependencies: [
-				"5CA75CA01A803357"
 				"142CEAE28CC979B5"
 				"5DEADC68E94F930F"
 				"6FFE6F897CC8BC2A"
@@ -532,8 +531,8 @@
 				type: "checkmark"
 			}]
 			title: "Iron Completion"
-			x: 0.0d
-			y: -9.5d
+			x: -0.5d
+			y: -10.0d
 		}
 		{
 			dependencies: ["27080CDFCD7A0AC9"]
@@ -843,8 +842,8 @@
 				id: "1190E9EDB71B518F"
 				type: "advancement"
 			}]
-			x: -5.0d
-			y: -7.0d
+			x: -6.0d
+			y: -7.5d
 		}
 		{
 			dependencies: ["2F231685847D74F5"]
@@ -869,8 +868,8 @@
 				id: "0A989BC38E1E39DA"
 				type: "advancement"
 			}]
-			x: -4.0d
-			y: -7.5d
+			x: -5.0d
+			y: -8.0d
 		}
 		{
 			dependencies: ["3CED3F5BBA4B35A5"]
@@ -895,8 +894,8 @@
 				id: "59436DB1184EBCEE"
 				type: "advancement"
 			}]
-			x: -7.0d
-			y: -7.5d
+			x: -7.5d
+			y: -8.0d
 		}
 		{
 			dependencies: ["3CED3F5BBA4B35A5"]
@@ -921,8 +920,8 @@
 				id: "4EA53D39C8DC4E27"
 				type: "advancement"
 			}]
-			x: -5.5d
-			y: -8.5d
+			x: -6.5d
+			y: -9.0d
 		}
 		{
 			dependencies: ["20DC2110D654C2D8"]
@@ -1553,8 +1552,8 @@
 				type: "item"
 			}]
 			title: "Advanced Materials"
-			x: 7.5d
-			y: -8.5d
+			x: 5.5d
+			y: -9.0d
 		}
 		{
 			dependencies: ["58A84DDA66A0816D"]
@@ -1579,8 +1578,8 @@
 				id: "3E80AD667BDF77A0"
 				type: "advancement"
 			}]
-			x: 6.5d
-			y: -7.5d
+			x: 4.5d
+			y: -8.0d
 		}
 		{
 			dependencies: ["1CE2E59DF8AB13AF"]
@@ -1618,8 +1617,8 @@
 				type: "checkmark"
 			}]
 			title: "Modular Armour"
-			x: 4.0d
-			y: -6.0d
+			x: 2.0d
+			y: -6.5d
 		}
 	]
 	title: "Sanguines of Iron"

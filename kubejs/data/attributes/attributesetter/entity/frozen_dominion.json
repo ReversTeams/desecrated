@@ -19,7 +19,7 @@
   "frostbound_sentinel": [
     {
       "attribute": "minecraft:generic.max_health",
-      "value": 250,
+      "value": 150,
       "operation": "ADDITION"
     },
     {
@@ -29,98 +29,98 @@
     },
     {
       "attribute": "minecraft:generic.attack_damage",
-      "value": 30,
+      "value": 15,
       "operation": "ADDITION"
     }
   ],
   "rimeweaver": [
     {
       "attribute": "minecraft:generic.max_health",
-      "value": 250,
+      "value": 150,
       "operation": "ADDITION"
     },
     {
       "attribute": "minecraft:generic.attack_damage",
-      "value": 30,
+      "value": 15,
       "operation": "ADDITION"
     }
   ],
   "stillbow": [
     {
       "attribute": "minecraft:generic.max_health",
-      "value": 250,
+      "value": 150,
       "operation": "ADDITION"
     },
     {
       "attribute": "minecraft:generic.attack_damage",
-      "value": 30,
+      "value": 15,
       "operation": "ADDITION"
     }
   ],
   "ice_monstrosity": [
     {
       "attribute": "minecraft:generic.max_health",
-      "value": 250,
+      "value": 150,
       "operation": "ADDITION"
     },
     {
       "attribute": "minecraft:generic.attack_damage",
-      "value": 30,
+      "value": 15,
       "operation": "ADDITION"
     }
   ],
   "turnkey": [
     {
       "attribute": "minecraft:generic.max_health",
-      "value": 250,
+      "value": 150,
       "operation": "ADDITION"
     },
     {
       "attribute": "minecraft:generic.attack_damage",
-      "value": 30,
+      "value": 15,
       "operation": "ADDITION"
     }
   ],
   "bone_lord": [
     {
       "attribute": "minecraft:generic.max_health",
-      "value": 350,
+      "value": 150,
       "operation": "ADDITION"
     },
     {
       "attribute": "minecraft:generic.attack_damage",
-      "value": 50,
+      "value": 35,
       "operation": "ADDITION"
     }
   ],
   "lamplighter": [
     {
       "attribute": "minecraft:generic.max_health",
-      "value": 350,
+      "value": 150,
       "operation": "ADDITION"
     },
     {
       "attribute": "minecraft:generic.attack_damage",
-      "value": 50,
+      "value": 35,
       "operation": "ADDITION"
     }
   ],
   "vault_warden": [
     {
       "attribute": "minecraft:generic.max_health",
-      "value": 150,
+      "value": 50,
       "operation": "ADDITION"
     },
     {
       "attribute": "minecraft:generic.attack_damage",
-      "value": 30,
+      "value": 15,
       "operation": "ADDITION"
     }
   ],
   "shade_shepherd": [
     {
       "attribute": "minecraft:generic.max_health",
-      "value": 150,
+      "value": 50,
       "operation": "ADDITION"
     },
     {
@@ -130,19 +130,19 @@
     },
     {
       "attribute": "minecraft:generic.attack_damage",
-      "value": 30,
+      "value": 15,
       "operation": "ADDITION"
     }
   ],
   "forge_overseer": [
     {
       "attribute": "minecraft:generic.max_health",
-      "value": 150,
+      "value": 50,
       "operation": "ADDITION"
     },
     {
       "attribute": "minecraft:generic.attack_damage",
-      "value": 30,
+      "value": 15,
       "operation": "ADDITION"
     }
   ]

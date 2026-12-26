@@ -3814,6 +3814,7 @@
 		}
 		{
 			dependencies: ["6F3A5BBFC72E0DBF"]
+			description: ["&a(To obtain forbidden knowledge, throw a forbidden bookshelf on the ground as an item and have it be struck by lightning.)"]
 			entity_vis_size: 1.0f
 			id: "4EBF32AEC732A6CA"
 			rewards: [{

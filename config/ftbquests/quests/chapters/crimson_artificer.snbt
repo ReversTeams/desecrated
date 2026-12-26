@@ -99,6 +99,11 @@
 	quests: [
 		{
 			dependencies: ["6206A30278772A0E"]
+			description: [
+				"&4If you wish to get the drop on your enemy from afar, then I would suggest the scoped crossbow."
+				""
+				"I could finally be the one sniping the hunters rather than the other way around."
+			]
 			entity_vis_size: 1.0f
 			id: "12A2B900686AFA48"
 			rewards: [{
@@ -125,6 +130,11 @@
 		}
 		{
 			dependencies: ["6206A30278772A0E"]
+			description: [
+				"&4If you wish to riddle your foes with arrows, then I would suggest the automatic crossbow."
+				""
+				"Hunters rarely travel alone. With this, I could finally hold off their squads."
+			]
 			entity_vis_size: 1.0f
 			id: "049E060A9A98B739"
 			rewards: [{
@@ -153,6 +163,15 @@
 		}
 		{
 			dependencies: ["51B4F0043EFD8726"]
+			description: [
+				"So can any of these gears help me fight the hunters?"
+				""
+				"&4You could craft arrows with them. Arrows that seek their target."
+				""
+				"So they find their mark on their own?"
+				""
+				"&4Precisely. They won't match the hunters' firearms, but they may even the odds."
+			]
 			entity_vis_size: 1.0f
 			id: "6206A30278772A0E"
 			rewards: [{
@@ -193,6 +212,15 @@
 		}
 		{
 			dependencies: ["206C4BFFA737D67C"]
+			description: [
+				"I've got it! I'll make a drill with these clockwork parts, so I don't have to keep toiling in the mines all day."
+				""
+				"&4A fine use of your new knowledge. It will free you for more important tasks."
+				""
+				"I'll still have to keep an eye on it in case it needs repairs."
+				""
+				"&4Such is the burden of keeping servants. You of all people should remember that, young sanguine."
+			]
 			entity_vis_size: 1.0f
 			id: "15A0FF70F62AFAAB"
 			rewards: [
@@ -281,6 +309,15 @@
 			dependencies: [
 				"3529407D1A72FFCB"
 				"422F8B4E485EE7B3"
+			]
+			description: [
+				"These new metals have interesting applications, but they are hardly the inventions of the Artificers of old."
+				""
+				"&4For that, you will need a brass gear. Combine your brass with amethyst-reinforced iron."
+				""
+				"I could swear I remember inventions made with andesite and..."
+				""
+				"&4A false memory. Best not to dwell on it."
 			]
 			entity_vis_size: 1.0f
 			id: "51B4F0043EFD8726"
@@ -1058,6 +1095,16 @@
 		}
 		{
 			dependencies: ["51B4F0043EFD8726"]
+			description: [
+				"&4Now that you have the brass gear, you'll need a powerful tool to bring the Artificers' sentries and turrets to life."
+				""
+				"Is this...a wrench?"
+				""
+				"&4A powerful wrench!"
+				"..."
+				""
+				"&a(The wrench is used in some crafting recipes but is not consumed.)"
+			]
 			entity_vis_size: 1.0f
 			id: "532DC607CA70E1C1"
 			rewards: [
@@ -1165,6 +1212,7 @@
 		}
 		{
 			dependencies: ["59DD181B2F00F756"]
+			description: ["&a(Default controls: use the brass whistle to summon the dragonfly, then right-click it to mount. W, A, S, and D steer, Space rises, Left Shift descends, and Left Alt dismounts.)"]
 			entity_vis_size: 1.0f
 			id: "2C28FAC34AEE5EFC"
 			rewards: [{
@@ -2749,6 +2797,17 @@
 		}
 		{
 			dependencies: ["206C4BFFA737D67C"]
+			description: [
+				"I grow tired of always flying in my bat form. Instead, I will build a clockwork machine to fly me in comfort."
+				""
+				"&4A bold and brilliant idea. However, you will need a strong set of wings to carry both the machine and yourself."
+				""
+				"But where would I find wings strong enough for that?"
+				""
+				"&4Only one place I know of... the ships that drift beyond the void."
+				""
+				"Oh no."
+			]
 			entity_vis_size: 1.0f
 			id: "59DD181B2F00F756"
 			rewards: [
@@ -3132,6 +3191,19 @@
 		}
 		{
 			dependencies: ["76593EA6852DE6C8"]
+			description: [
+				"Grisha, I have collected many of these relics coursing with magic, but how do I use them?"
+				""
+				"&4You will need a template, young sanguine. One that lets you imbue your weapons and armour with each relic's effect."
+				""
+				"Can they be applied to more than weapons and armour?"
+				""
+				"&4You could try one on... say, a book?"
+				""
+				"Forget I asked."
+				"{@pagebreak}"
+				"&a(Use the template at a smithing table with your gear and a relic, just like a vanilla smithing template. The template is consumed and cannot be duplicated, so craft a new one for each item.)"
+			]
 			entity_vis_size: 1.0f
 			id: "74A4B93E1FA1AE91"
 			rewards: [
@@ -3152,11 +3224,19 @@
 				item: "ascendant_arcana:infusion_smithing_template"
 				type: "item"
 			}]
+			title: "Infusion Template"
 			x: -1.2499999999999991d
 			y: 6.1d
 		}
 		{
 			dependencies: ["74A4B93E1FA1AE91"]
+			description: [
+				"With these, my blade will bite deeper than ever."
+				""
+				"&4As would my tongue, if you were feeling generous."
+				""
+				"I am not."
+			]
 			entity_vis_size: 1.0f
 			id: "7C847B91B459352C"
 			rewards: [{
@@ -3182,6 +3262,15 @@
 		}
 		{
 			dependencies: ["74A4B93E1FA1AE91"]
+			description: [
+				"&4With these, your armour could outlast even the hunters' patience."
+				""
+				"And no, I will not be binding it to your spine."
+				""
+				"&4I said nothing."
+				""
+				"You were thinking it."
+			]
 			entity_vis_size: 1.0f
 			id: "61CFC4196BD26D74"
 			rewards: [{
@@ -3206,6 +3295,18 @@
 		}
 		{
 			dependencies: ["74A4B93E1FA1AE91"]
+			description: [
+				"&4A relic of shielding. Bound to your armour, perhaps the hunters' bullets will finally glance off."
+				""
+				"Before you ask..."
+				""
+				"&4I was not going to ask."
+				"Sanguine: ..."
+				""
+				"&4Though with these just hold me up and I'll block the bullets for you"
+				""
+				"I'll stick with armour thanks"
+			]
 			entity_vis_size: 1.0f
 			id: "3ED4E6F497BA6CC1"
 			rewards: [{
@@ -3231,6 +3332,11 @@
 		}
 		{
 			dependencies: ["74A4B93E1FA1AE91"]
+			description: [
+				"With this, I could dig and swing faster than ever."
+				""
+				"&4How wonderful for you. I cannot even turn my own pages."
+			]
 			entity_vis_size: 1.0f
 			id: "3BD3801B1CEDA237"
 			rewards: [{
@@ -3256,6 +3362,11 @@
 		}
 		{
 			dependencies: ["74A4B93E1FA1AE91"]
+			description: [
+				"This one hums just like the feather did."
+				""
+				"&4Magic belongs in books, young sanguine. I am simply stating the facts."
+			]
 			entity_vis_size: 1.0f
 			id: "3220B67522BB5C0D"
 			rewards: [
@@ -6274,6 +6385,17 @@
 		}
 		{
 			dependencies: ["532DC607CA70E1C1"]
+			description: [
+				"If I shape the brass into smaller gears, I could use them to build small contraptions."
+				""
+				"&4You're really thinking like an Artificer now, young sanguine."
+				""
+				"Everything is clicking into place in my head, like..."
+				""
+				"&4...clockwork?"
+				""
+				"Yes, exactly!"
+			]
 			entity_vis_size: 1.0f
 			id: "206C4BFFA737D67C"
 			rewards: [{
