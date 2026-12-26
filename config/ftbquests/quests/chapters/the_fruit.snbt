@@ -67,7 +67,7 @@
 				""
 				"&4I haven't heard of suitcase artefacts."
 				""
-				"I'll try to open it, let's see what's inside."
+				"I'll try to open it, let's see what's inside. Just in case this is some sort of &lflying island dimension&r, I should bring teleportation or flying relics. Or prepare to transform into bat mode."
 			]
 			entity_vis_size: 1.0f
 			hide_until_deps_complete: true
@@ -472,6 +472,11 @@
 			id: "645A41C6166C6AFB"
 			rewards: [
 				{
+					id: "005216A04DF4ADD4"
+					item: "dimension_suitcase:dimension_portal"
+					type: "item"
+				}
+				{
 					exclude_from_claim_all: true
 					id: "488CF273DFB03B0A"
 					table_id: 7289787470242145730L
@@ -536,6 +541,17 @@
 			hide_until_deps_complete: true
 			id: "1F69E0EBAE7154B8"
 			rewards: [
+				{
+					id: "4C3788D5A07CBFB5"
+					item: {
+						Count: 1
+						id: "patchouli:guide_book"
+						tag: {
+							"patchouli:book": "frozen_dominion:kronika"
+						}
+					}
+					type: "item"
+				}
 				{
 					exclude_from_claim_all: true
 					id: "6146A6B143492B77"

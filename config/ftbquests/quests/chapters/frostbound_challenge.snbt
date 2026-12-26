@@ -1,0 +1,422 @@
+{
+	autofocus_id: "21CED0752D70DFBA"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "frostbound_challenge"
+	group: "52FD723F675D07C8"
+	icon: {
+		Count: 1
+		id: "immersive_weathering:ice_sickle"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "4FE11F029C3583F6"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&o&7Notes from Eleonore's Travels, Tome VIII"
+				""
+				"&fI've encountered this strange custom in the lands of Black Barar. Every year in a cold winter day, their Great Creator offers them six challenges to prove themselves with great rewards. The people prepare strange candy canes that can summon the great Krampus."
+			]
+			entity_vis_size: 1.0f
+			id: "21CED0752D70DFBA"
+			rewards: [
+				{
+					id: "243EC30D5B88BDCF"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					id: "36B40BEFCBC66169"
+					item: {
+						Count: 1
+						id: "concatenatedadditionsartefacts:doom_candy_cane"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "792795D9BE0E6628"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				id: "655D111E06DF254F"
+				item: "minecraft:ice"
+				type: "item"
+			}]
+			title: "Frostbound Challenge"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["21CED0752D70DFBA"]
+			description: [
+				"&o&7Notes from Eleonore's Travels, Tome VIII"
+				""
+				"&c\"&cMe and my battle buddies, we don't fear no Krampus! In fact, we're going on a hunt! Krampus is no legend, he is very real and is rumored to appear in the winter months. Well, let's go find him! Let's eat all of the gingerbread in the world to summon him!\""
+				""
+				"{@pagebreak}"
+				"&c\"&cIt's time for a fight! A local archmage told of us of a recipe we can use to cook a fabled \\\"Candy Cane of Doom\\\", which not only will summon Krampus, but a whole special bossfight! I'm excited! The dark ice we found even was one of the rare ingredients needed! Now, let's group up and defeat this foe!\""
+			]
+			entity_vis_size: 1.5f
+			id: "47AF46FBD27E2616"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "49A3A688878F0AEA"
+					table_id: 6454273999420670365L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "17F1A06812F39252"
+					table_id: 3275013990180500017L
+					type: "random"
+				}
+				{
+					id: "10BCC8C319352967"
+					item: "concatenatedadditionsartefacts:rython"
+					type: "item"
+				}
+			]
+			subtitle: "Writings from a Hunter"
+			tasks: [{
+				entity: "vardeex_christmas_bosses:krampus"
+				entity_use_tag: false
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: false
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "566E4BDB3567B3FE"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Krampus"
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["21CED0752D70DFBA"]
+			description: [
+				"&o&7Notes from Eleonore's Travels, Tome VIII"
+				""
+				"&fI have been told by the locals that the Yeti is found in a lair, an ice cave in frozen peaks."
+			]
+			entity_vis_size: 1.5f
+			id: "679F2F5D73A341DF"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "55A17E834A727C23"
+					table_id: 6454273999420670365L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1B02982BC86726EF"
+					table_id: 8119722541992150387L
+					type: "random"
+				}
+				{
+					id: "0299AC8250777F3B"
+					item: {
+						Count: 1
+						id: "vampirism:amulet"
+						tag: {
+							Damage: 0
+							refinement_set: "vampirism:freeze_duration_buffed"
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "vardeex_christmas_bosses:yeti"
+				entity_use_tag: false
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: false
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "0F7067672BC04054"
+				type: "kill"
+				value: 1L
+			}]
+			title: "The Yeti"
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["21CED0752D70DFBA"]
+			description: [
+				"&o&7Notes from Eleonore's Travels, Tome VIII"
+				""
+				"&fTo summon a nutcracker general, I must build a toy box, being an empty chest surrounded by a jukebox playing music and a note block. Then I must use a wind-up key."
+				""
+				"&fThe general will summon a full army with soldiers, lancers and drummers. I believe the army of Black Barar has taken inspiration for new formations against their ever-greedy neighbour: Gold Barar."
+			]
+			entity_vis_size: 1.5f
+			id: "2511A4E46D909145"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "14F34F4595F54E2D"
+					table_id: 6454273999420670365L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "06B5818F5C0C9DE0"
+					table_id: 5967352122958418807L
+					type: "random"
+				}
+				{
+					id: "78F3C5C6C7AB94F0"
+					item: "concatenatedadditionsartefacts:maple_bottle"
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "vardeex_christmas_bosses:nutcracker_general"
+				entity_use_tag: false
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: false
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "773D6CDE47C7A91E"
+				type: "kill"
+				value: 1L
+			}]
+			title: "The Nutcracker General"
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["21CED0752D70DFBA"]
+			description: [
+				"&o&7Notes from Eleonore's Travels, Tome VIII"
+				""
+				"&fThere are legends of a deadly ice spirit waiting atop frost peaks and making easy work of any adventurer who gets too close. There are remains of their frozen armour now turned to artefacts with the spiritual ice."
+			]
+			entity_vis_size: 1.5f
+			id: "7F2B538D5AFD0574"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "05F5811EB3ED932E"
+					table_id: 6454273999420670365L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0264110826E5B754"
+					table_id: 6522480712724039605L
+					type: "random"
+				}
+				{
+					id: "1D062C40EA5E9E5D"
+					item: {
+						Count: 1
+						id: "concatenatedadditionstools:condensed_ice_armor_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4275B776CF0AD83A"
+					item: {
+						Count: 1
+						id: "concatenatedadditionstools:condensed_ice_armor_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1EFC273D92FDC844"
+					item: {
+						Count: 1
+						id: "concatenatedadditionstools:condensed_ice_armor_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7D75B5BB7F3E27B8"
+					item: {
+						Count: 1
+						id: "concatenatedadditionstools:condensed_ice_armor_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "vardeex_christmas_bosses:jack_frost"
+				entity_use_tag: false
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: false
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "7C1C6541582AB6F4"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Jack Frost"
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["21CED0752D70DFBA"]
+			description: [
+				"&o&7Notes from Eleonore's Travels, Tome VIII"
+				""
+				"&fThe summoning ritual for the Snow King is quite simple. I just need to build the most exotic of snowmen. First, stacking 2 snow blocks together and then a packed ice block on top. Then, I need to place the crown on the packed ice and the Snow King will be summoned."
+				""
+				"&fI've been told he reigns in a grand castle guarded by turrets. Perhaps I should bring some minions of my own."
+			]
+			entity_vis_size: 1.5f
+			id: "2ED4CDEC3FCC1B57"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "53B5FF4AC0114997"
+					table_id: 6454273999420670365L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6E914B1C4797E7ED"
+					table_id: 3682133338790196090L
+					type: "random"
+				}
+				{
+					id: "3AA12A459499D874"
+					item: "concatenatedadditionsartefacts:ice_crystal_ball"
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "vardeex_christmas_bosses:snow_king"
+				entity_use_tag: false
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: false
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "3DD8C2B8007B838A"
+				type: "kill"
+				value: 1L
+			}]
+			title: "The Snow King"
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["21CED0752D70DFBA"]
+			description: [
+				"&o&7Notes from Eleonore's Travels, Tome VIII"
+				""
+				"&fThe summoning ritual for the Gingerbread Giant is a bit more complex. It's like cooking a giant gingerbread abomination. First, we need to lit 4 furnaces at once, place a cake at the center point of those 4 furnaces and &a(right click) &fthrow a gingerbread heart into the cake."
+			]
+			entity_vis_size: 1.5f
+			id: "5EB9F61652A8BF8B"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "679DC4359FDD0442"
+					table_id: 6454273999420670365L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "70538D9DD709AAD1"
+					table_id: 5114517534435723353L
+					type: "random"
+				}
+			]
+			tasks: [{
+				entity: "vardeex_christmas_bosses:gingerbread_giant"
+				entity_use_tag: false
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: false
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "020D226DBCC1B971"
+				type: "kill"
+				value: 1L
+			}]
+			title: "The Gingerbread Giant"
+			x: 0.0d
+			y: 2.0d
+		}
+	]
+	subtitle: ["Winter 2026 Seasonal Event"]
+	title: "Frostbound Challenge"
+}
