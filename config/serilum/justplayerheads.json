@@ -11,5 +11,9 @@
 	"playerHeadDropChance": {
 		"//": "Sets the chance of a player dropping their head if 'playerDropsHeadOnDeath' is enabled. min: 0.0001, max: 1",
 		"value": 1.0
+	},
+	"onlyOperatorsCanUseJphCommand": {
+		"//": "If only operators can use the /jph command to get a player's head.",
+		"value": true
 	}
 }
