@@ -28,6 +28,12 @@ ServerEvents.recipes(event => {
         '#desecrated:soap_ingredient'
     )
 
+    event.replaceInput(
+        { input: 'minecraft:bread' },
+        'minecraft:bread',
+        '#forge:bread'
+    )
+
     // event.replaceInput(
     //     { input: '#biomancy:raw_meats' },
     //     '#biomancy:raw_meats',
